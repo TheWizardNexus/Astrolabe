@@ -1,0 +1,61 @@
+name: Deploy Astrolabe to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - index.html
+      - assets/**
+      - .nojekyll
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Validate public files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s index.html
+          test -s assets/astrolabe-readme-header.png
+          grep -q '<title>Astrolabe</title>' index.html
+          grep -q 'The Wizard Nexus' index.html
+          grep -q 'selection-panel' index.html
+
+      - name: Assemble allowlisted site
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p _site/assets
+          cp index.html .nojekyll _site/
+          cp assets/astrolabe-readme-header.png _site/assets/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
