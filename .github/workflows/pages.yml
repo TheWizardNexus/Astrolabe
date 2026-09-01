@@ -6,7 +6,10 @@ on:
       - main
     paths:
       - index.html
+      - map.html
       - assets/**
+      - src/astrolabe.fragment.html
+      - scripts/sync-fragment.mjs
       - .nojekyll
       - .github/workflows/pages.yml
   workflow_dispatch:
@@ -38,18 +41,25 @@ jobs:
         run: |
           set -euo pipefail
           test -s index.html
+          test -s map.html
           test -s assets/astrolabe-readme-header.png
-          grep -q '<title>Astrolabe</title>' index.html
+          test -s assets/astrolabe-home-hero.png
+          test -s assets/astrolabe-mark.svg
+          grep -q '<title>Astrolabe — Navigate the TWiN ecosystem</title>' index.html
           grep -q 'The Wizard Nexus' index.html
           grep -q 'selection-panel' index.html
+          grep -q 'map-search' index.html
+          grep -q 'TWiN Home' index.html
+          grep -q 'Contact' index.html
+          node scripts/sync-fragment.mjs --check
 
       - name: Assemble allowlisted site
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p _site/assets
-          cp index.html .nojekyll _site/
-          cp assets/astrolabe-readme-header.png _site/assets/
+          cp index.html map.html .nojekyll _site/
+          cp assets/astrolabe-readme-header.png assets/astrolabe-home-hero.png assets/astrolabe-mark.svg _site/assets/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

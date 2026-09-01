@@ -1,36 +1,52 @@
 <section id="astrolabe" aria-labelledby="astrolabe-title">
   <nav class="site-bar" aria-label="Astrolabe navigation">
-    <a class="site-brand" href="#astrolabe-title" aria-label="Astrolabe home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"></circle><circle cx="16" cy="16" r="7"></circle><path d="M16 3v26M3 16h26m-13-9 4 9-4 9-4-9Z"></path></svg>
+    <a class="site-brand" href="index.html" aria-label="Astrolabe home">
+      <svg class="brand-mark" viewBox="0 0 96 96" width="32" height="32" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="#d9c27f" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="48" cy="48" r="42" stroke-width="1.4"/>
+          <circle cx="48" cy="48" r="30" stroke-width="1.4"/>
+          <circle cx="48" cy="48" r="17" stroke-width="1.4"/>
+          <path d="M48 6v84M6 48h84M18.3 18.3l59.4 59.4M77.7 18.3 18.3 77.7" stroke-width="1.4"/>
+          <path d="m48 17 8 26 23 5-23 5-8 26-8-26-23-5 23-5Z" stroke-width="2"/>
+        </g>
+        <circle cx="48" cy="48" r="4" fill="#d9c27f"/>
+      </svg>
       <span>Astrolabe</span>
     </a>
     <div class="site-links">
-      <a href="#landscape-inventory">Explore the map</a>
-      <a href="https://github.com/TheWizardNexus/Astrolabe" target="_blank" rel="noreferrer">Source</a>
-      <a href="https://github.com/TheWizardNexus" target="_blank" rel="noreferrer">TWiN projects</a>
+      <a href="https://thewizardnexus.github.io/TheWizardNexus.com/">TWiN Home</a>
+      <a href="https://thewizardnexus.github.io/TheWizardNexus.com/contact.html">Contact</a>
+      <a href="#astrolabe" aria-label="Back to the top of Astrolabe">Back to top ↑</a>
     </div>
   </nav>
+  <div class="astrolabe-hero">
+    <img src="assets/astrolabe-home-hero.png" width="1374" height="505" alt="A brass astrolabe and a field of connected stars beneath the words Astrolabe: Navigate the TWiN ecosystem.">
+  </div>
   <header class="landscape-header">
     <div class="title-lockup">
       <svg class="astrolabe-emblem" viewBox="0 0 96 96" aria-hidden="true">
-        <circle cx="48" cy="48" r="42"></circle><circle cx="48" cy="48" r="30"></circle><circle cx="48" cy="48" r="17"></circle>
-        <path d="M48 6v84M6 48h84M18.3 18.3l59.4 59.4M77.7 18.3 18.3 77.7"></path>
-        <path class="needle" d="m48 17 8 26 23 5-23 5-8 26-8-26-23-5 23-5Z"></path><circle class="hub" cx="48" cy="48" r="4"></circle>
+        <circle cx="48" cy="48" r="42" stroke-width="1.4"></circle>
+        <circle cx="48" cy="48" r="30" stroke-width="1.4"></circle>
+        <circle cx="48" cy="48" r="17" stroke-width="1.4"></circle>
+        <path d="M48 6v84M6 48h84M18.3 18.3l59.4 59.4M77.7 18.3 18.3 77.7" stroke-width="1.4"></path>
+        <path d="m48 17 8 26 23 5-23 5-8 26-8-26-23-5 23-5Z" stroke-width="2"></path>
+        <circle class="hub" cx="48" cy="48" r="4"></circle>
       </svg>
       <div>
-        <p class="eyebrow">THE WIZARD NEXUS · SYSTEM OF SYSTEMS</p>
-        <h2 id="astrolabe-title">Astrolabe</h2>
-        <p class="header-copy">A navigable view of TWiN: life-first foundations, shared technology, products, programs, audiences, and funding—one bounded foothold at a time.</p>
+        <p class="eyebrow">THE TWiN ECOSYSTEM · MADE NAVIGABLE</p>
+        <h1 id="astrolabe-title">Explore the ecosystem</h1>
+        <p class="header-copy"><strong>Astrolabe is TWiN’s living relationship map.</strong> It brings the ecosystem’s projects, standards, programs, organizations, public missions, evidence, and infrastructure into one navigable view—showing not only what exists, but what supports it, what it enables, and how mature the work is.</p>
+        <p class="header-instruction">Search for a name, audience, or capability; filter by status; or choose a section. Then select any map item to inspect its role, public evidence, and immediate relationships.</p>
       </div>
     </div>
-    <div class="landscape-metrics" aria-label="Astrolabe totals">
-      <span><strong id="landscape-node-count">0</strong> points</span>
-      <span><strong id="landscape-edge-count">0</strong> bearings</span>
-      <span><strong id="landscape-layer-count">0</strong> rings</span>
+    <div class="landscape-metrics" role="group" aria-label="Astrolabe totals">
+      <span><strong id="landscape-node-count">0</strong> mapped items</span>
+      <span><strong id="landscape-edge-count">0</strong> relationships</span>
+      <span><strong id="landscape-layer-count">0</strong> sections</span>
     </div>
   </header>
 
-  <div class="relationship-legend" aria-label="Relationship legend">
+  <div class="relationship-legend" role="group" aria-label="Relationship legend">
     <span><i class="legend-mark type-current" aria-hidden="true"></i>Current / explicit</span>
     <span><i class="legend-mark type-lineage" aria-hidden="true"></i>Origin / foundation</span>
     <span><i class="legend-mark type-funding" aria-hidden="true"></i>Awarded / submitted</span>
@@ -38,75 +54,128 @@
     <span class="legend-guidance">Connected tiles brighten; a left or right color edge shows the bearing direction.</span>
   </div>
 
-  <article class="card selection-panel" aria-labelledby="selection-name" aria-live="polite">
+  <section class="section-jump" aria-labelledby="section-jump-title">
+    <div class="section-jump-heading">
+      <p class="eyebrow">MAP DIRECTORY</p>
+      <h2 id="section-jump-title">Choose a section</h2>
+    </div>
+    <nav id="section-directory" class="section-directory" aria-label="Map sections"></nav>
+  </section>
+
+  <section class="map-tools" aria-labelledby="map-tools-title">
+    <div class="search-field">
+      <label id="map-tools-title" for="map-search">Find a project, program, audience, or capability</label>
+      <input id="map-search" type="search" placeholder="Search the full map" autocomplete="off">
+    </div>
+    <div class="status-filters" role="group" aria-label="Filter by status">
+      <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true" data-tooltip="Show every mapped status.">All</button>
+      <button type="button" class="filter-button" data-filter="current" aria-pressed="false" data-tooltip="Includes Current, Operational, Verified, Foundational, and current audiences.">Current</button>
+      <button type="button" class="filter-button" data-filter="development" aria-pressed="false" data-tooltip="Includes Development, Experimental, and Blueprint work.">In development</button>
+      <button type="button" class="filter-button" data-filter="planned" aria-pressed="false" data-tooltip="Includes planning, preparation, screening, targets, intended impacts, and other future work.">Planned</button>
+      <button type="button" class="filter-button" data-filter="submitted" aria-pressed="false" data-tooltip="Shows formally submitted opportunities.">Submitted</button>
+      <button type="button" class="filter-button" data-filter="awarded" aria-pressed="false" data-tooltip="Includes awarded and approved support.">Awarded</button>
+    </div>
+    <p id="map-results" class="map-results" aria-live="polite"></p>
+  </section>
+
+  <details class="status-guide">
+    <summary>Status group definitions</summary>
+    <p><strong>Current</strong> includes Current, Operational, Verified, Foundational, and current audiences. <strong>In development</strong> includes Development, Experimental, and Blueprint work. <strong>Planned</strong> includes planning, preparation, screening, targets, intended impacts, and other future work. <strong>Submitted</strong> and <strong>Awarded</strong> remain distinct, with approved support included under Awarded.</p>
+  </details>
+
+  <div class="map-workspace">
+    <div class="inventory-column">
+      <div class="inventory-heading">
+        <div class="inventory-heading-top">
+          <div><p class="eyebrow">THE CONSTELLATION</p><h2 id="inventory-title">Explore the complete map</h2></div>
+          <div class="inventory-actions">
+            <button id="clear-section-focus" class="btn btn-ghost" type="button" hidden>Show all sections</button>
+            <button id="show-details" class="btn btn-ghost show-details-button" type="button" aria-controls="relationship-panel" aria-expanded="false" hidden>Show details →</button>
+          </div>
+        </div>
+        <p>Select an item to inspect its evidence, public links, and immediate relationships. Search and filters narrow the map without removing its underlying information.</p>
+      </div>
+      <div id="landscape-inventory" class="landscape-inventory"></div>
+    </div>
+
+  <article class="card selection-panel" id="relationship-panel" aria-labelledby="selection-name" aria-live="polite">
+    <button class="panel-toggle" id="relationship-toggle" type="button" aria-expanded="true" aria-controls="relationship-body">
+      <span>Relationship view</span><span class="panel-toggle-label">Hide details</span>
+    </button>
+    <div class="selection-body" id="relationship-body">
     <div class="selected-core">
-      <svg class="selected-astrolabe" viewBox="0 0 64 64" aria-hidden="true">
-        <circle cx="32" cy="32" r="28"></circle><circle cx="32" cy="32" r="18"></circle><path d="M32 4v56M4 32h56"></path>
-        <path class="needle" d="m32 11 6 16 15 5-15 5-6 16-6-16-15-5 15-5Z"></path><circle class="hub" cx="32" cy="32" r="3"></circle>
+      <svg class="selected-astrolabe" viewBox="0 0 96 96" aria-hidden="true">
+        <circle cx="48" cy="48" r="42" stroke-width="1.4"></circle>
+        <circle cx="48" cy="48" r="30" stroke-width="1.4"></circle>
+        <circle cx="48" cy="48" r="17" stroke-width="1.4"></circle>
+        <path d="M48 6v84M6 48h84M18.3 18.3l59.4 59.4M77.7 18.3 18.3 77.7" stroke-width="1.4"></path>
+        <path d="m48 17 8 26 23 5-23 5-8 26-8-26-23-5 23-5Z" stroke-width="2"></path>
+        <circle class="hub" cx="48" cy="48" r="4"></circle>
       </svg>
       <div class="selection-copy">
-        <p class="eyebrow">SELECTED RELATIONSHIP LENS · STAYS IN VIEW</p>
+        <p class="eyebrow">SELECTED MAP ITEM</p>
         <div class="selected-meta"><span id="selection-layer" class="layer-label"></span><span id="selection-status" class="badge"></span></div>
-        <h3 id="selection-name"></h3>
+        <h3 id="selection-name">The Wizard Nexus</h3>
         <p id="selection-role" class="selected-role"></p>
         <p id="selection-summary" class="selected-summary"></p>
-        <div id="selection-links" class="selection-links" aria-label="Selected project links"></div>
+        <nav id="selection-links" class="selection-links" aria-label="Selected project links"></nav>
       </div>
       <details class="evidence-disclosure"><summary>Evidence boundary</summary><p id="selection-evidence"></p></details>
     </div>
     <div class="relationship-orbits">
       <section class="relationship-side" aria-labelledby="incoming-title">
-        <div class="side-heading"><span class="direction-symbol" aria-hidden="true">→</span><h3 id="incoming-title">Feeds, funds, or informs <span id="incoming-count" class="badge">0</span></h3></div>
+        <div class="side-heading"><span class="direction-symbol" aria-hidden="true">→</span><h3 id="incoming-title">Supported by: <span id="incoming-count" class="badge">0</span></h3></div>
         <div id="incoming-relations" class="relation-list"></div>
       </section>
       <section class="relationship-side" aria-labelledby="outgoing-title">
-        <div class="side-heading"><h3 id="outgoing-title">Enables, powers, or leads to <span id="outgoing-count" class="badge">0</span></h3><span class="direction-symbol" aria-hidden="true">→</span></div>
+        <div class="side-heading"><h3 id="outgoing-title">Supports or enables: <span id="outgoing-count" class="badge">0</span></h3><span class="direction-symbol" aria-hidden="true">→</span></div>
         <div id="outgoing-relations" class="relation-list"></div>
       </section>
     </div>
+    </div>
   </article>
-
-  <div class="inventory-heading">
-    <div><p class="eyebrow">THE CONSTELLATION</p><h3>Eight navigational rings</h3></div>
-    <p>Select any point. Your scroll position stays put while the sticky lens redraws its immediate relationships.</p>
   </div>
-  <div id="landscape-inventory" class="landscape-inventory"></div>
   <footer class="landscape-footer">
     <p><strong>Evidence discipline:</strong> awards, submissions, operating integrations, and intended outcomes are labeled separately. “Planned” is direction—not a claim of deployment, authorization, clinical efficacy, or government endorsement.</p>
     <p><strong>Public-safety boundary:</strong> Astrolabe supports lawful evidence, accountable investigators, due process, human judgment, and survivor safety. It does not automate accusations, punishment, targeting, or vigilante action.</p>
-    <p>Evidence reviewed August 13, 2026 from product repositories, GitHub portfolios, Monday boards, Gmail confirmations, Google Drive program blueprints, grant records, and owner direction.</p>
+    <p>Map structure, public links, and current public-site evidence refreshed August 31, 2026. Other operational claims retain their August 13, 2026 evidence boundary unless a newer public update is identified.</p>
+    <p><a href="https://thewizardnexus.github.io/TheWizardNexus.com/">TWiN Home</a> · <a href="https://thewizardnexus.github.io/TheWizardNexus.com/contact.html">Contact TWiN</a></p>
   </footer>
 </section>
 
 <style>
   #astrolabe {
-    position: relative; width: 100%; color: var(--foreground);
+    position: relative; width: min(100%, 1440px); margin-inline: auto; padding-inline: clamp(.25rem,1vw,1rem); color: var(--foreground);
     background:
       radial-gradient(circle at 8% 2%, color-mix(in srgb, var(--primary) 10%, transparent), transparent 18rem),
       radial-gradient(circle at 92% 10%, color-mix(in srgb, var(--viz-series-5) 12%, transparent), transparent 20rem);
   }
   #astrolabe *, #astrolabe *::before, #astrolabe *::after { box-sizing: border-box; }
-  #astrolabe h2, #astrolabe h3, #astrolabe p { margin-block-start: 0; }
+  #astrolabe h1, #astrolabe h2, #astrolabe h3, #astrolabe p { margin-block-start: 0; }
   #astrolabe button { font: inherit; }
-  #astrolabe .site-bar { position: sticky; top: 0; z-index: 40; display: flex; gap: 1rem; align-items: center; justify-content: space-between; margin-block-end: 1rem; padding-block: .65rem; border-block-end: 1px solid var(--border); background: color-mix(in srgb,var(--background) 94%,transparent); backdrop-filter: blur(18px); }
+  #astrolabe [hidden] { display: none !important; }
+  #astrolabe .site-bar { position: sticky; top: 0; z-index: 40; display: flex; flex-wrap: wrap; gap: .55rem 1rem; align-items: center; justify-content: space-between; margin-block-end: 1rem; padding-block: .65rem; border-block-end: 1px solid var(--border); background: color-mix(in srgb,var(--background) 94%,transparent); backdrop-filter: blur(18px); }
   #astrolabe .site-brand { display: inline-flex; gap: .5rem; align-items: center; color: var(--foreground); font-weight: 500; text-decoration: none; }
-  #astrolabe .site-brand svg { width: 1.75rem; height: 1.75rem; color: var(--viz-series-2); fill: none; stroke: currentColor; stroke-width: 1.25; }
+  #astrolabe .site-brand .brand-mark { display: block; width: 2rem; height: 2rem; flex: 0 0 auto; }
+  #astrolabe .astrolabe-hero { margin-block: .25rem 1rem; overflow: hidden; border: 1px solid color-mix(in srgb,var(--viz-series-2) 42%,var(--border)); border-radius: var(--radius-lg); background: #07111d; }
+  #astrolabe .astrolabe-hero img { display: block; width: 100%; height: auto; }
   #astrolabe .site-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; justify-content: flex-end; }
-  #astrolabe .site-links a { color: var(--muted-foreground); font-weight: 500; text-decoration-color: color-mix(in srgb,var(--viz-series-1) 55%,transparent); text-underline-offset: .2rem; }
+  #astrolabe .site-links a { min-height: 2.75rem; display: inline-flex; align-items: center; color: var(--muted-foreground); font-size: .875rem; font-weight: 600; text-decoration-color: color-mix(in srgb,var(--viz-series-1) 55%,transparent); text-underline-offset: .2rem; }
   #astrolabe .site-links a:hover { color: var(--foreground); }
-  #astrolabe .eyebrow { margin-block-end: .3rem; color: var(--muted-foreground); font-size: .7rem; font-weight: 750; letter-spacing: .11em; }
+  #astrolabe .eyebrow { margin-block-end: .3rem; color: var(--muted-foreground); font-size: .875rem; font-weight: 750; letter-spacing: .09em; }
   #astrolabe .landscape-header { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 1.5rem; align-items: end; padding-block-end: 1rem; border-block-end: 1px solid var(--border); }
   #astrolabe .title-lockup { display: flex; gap: 1rem; align-items: center; min-width: 0; }
-  #astrolabe .astrolabe-emblem { flex: 0 0 4.4rem; width: 4.4rem; height: 4.4rem; color: var(--primary); }
-  #astrolabe .astrolabe-emblem circle, #astrolabe .astrolabe-emblem path, #astrolabe .selected-astrolabe circle, #astrolabe .selected-astrolabe path { fill: none; stroke: currentColor; stroke-width: 1.4; vector-effect: non-scaling-stroke; }
-  #astrolabe .astrolabe-emblem .needle, #astrolabe .selected-astrolabe .needle { stroke-width: 2; }
-  #astrolabe .astrolabe-emblem .hub, #astrolabe .selected-astrolabe .hub { fill: currentColor; }
-  #astrolabe .landscape-header h2 { margin-block-end: .35rem; font-size: clamp(1.75rem,5vw,2.8rem); line-height: 1; letter-spacing: -.045em; }
-  #astrolabe .header-copy { max-width: 52rem; margin-block-end: 0; color: var(--muted-foreground); line-height: 1.55; }
-  #astrolabe .landscape-metrics { display: grid; grid-template-columns: repeat(3,auto); gap: .8rem; white-space: nowrap; color: var(--muted-foreground); font-size: .78rem; }
+  #astrolabe .astrolabe-emblem { flex: 0 0 4.4rem; width: 4.4rem; height: 4.4rem; color: var(--brand-gold); }
+  #astrolabe .astrolabe-emblem circle, #astrolabe .astrolabe-emblem path, #astrolabe .selected-astrolabe circle, #astrolabe .selected-astrolabe path { fill: none; stroke: currentColor; vector-effect: non-scaling-stroke; }
+  #astrolabe .astrolabe-emblem .hub, #astrolabe .selected-astrolabe .hub { fill: currentColor; stroke: none; }
+  #astrolabe .landscape-header h1 { margin-block-end: .35rem; font-size: clamp(1.75rem,5vw,2.8rem); line-height: 1; letter-spacing: -.045em; }
+  #astrolabe .header-copy { max-width: 54rem; margin-block-end: .35rem; color: var(--muted-foreground); line-height: 1.55; }
+  #astrolabe .header-copy strong { color: var(--foreground); }
+  #astrolabe .header-instruction { max-width: 54rem; margin-block-end: 0; color: var(--foreground); font-size: .875rem; line-height: 1.5; }
+  #astrolabe .landscape-metrics { display: grid; grid-template-columns: repeat(3,auto); gap: .8rem; white-space: nowrap; color: var(--muted-foreground); font-size: .875rem; }
   #astrolabe .landscape-metrics span { display: grid; gap: .08rem; }
   #astrolabe .landscape-metrics strong { color: var(--foreground); font-size: 1.35rem; line-height: 1; }
-  #astrolabe .relationship-legend { display: flex; flex-wrap: wrap; gap: .55rem 1rem; align-items: center; padding-block: .8rem; color: var(--muted-foreground); font-size: .72rem; }
+  #astrolabe .relationship-legend { display: flex; flex-wrap: wrap; gap: .55rem 1rem; align-items: center; padding-block: .8rem; color: var(--muted-foreground); font-size: .875rem; }
   #astrolabe .relationship-legend span { display: inline-flex; gap: .38rem; align-items: center; }
   #astrolabe .relationship-legend .legend-guidance { flex-basis: 100%; color: var(--foreground); }
   #astrolabe .legend-mark { width: .65rem; height: .65rem; border-radius: 50%; background: var(--muted-foreground); }
@@ -115,36 +184,72 @@
   #astrolabe .type-funding { --relation-color: var(--viz-series-2); }
   #astrolabe .type-planned { --relation-color: var(--viz-series-1); }
   #astrolabe .legend-mark.type-current, #astrolabe .legend-mark.type-lineage, #astrolabe .legend-mark.type-funding, #astrolabe .legend-mark.type-planned { background: var(--relation-color); }
-  #astrolabe .selection-panel { position: sticky; top: 4.25rem; z-index: 30; height: 23.5rem; margin-block: 0 1.2rem; overflow: hidden; backdrop-filter: blur(18px); }
-  #astrolabe .selected-core { display: grid; grid-template-columns: auto minmax(0,1fr) minmax(8rem,16rem); gap: .9rem; align-items: start; }
-  #astrolabe .selected-astrolabe { width: 3rem; height: 3rem; color: var(--primary); }
+  #astrolabe .map-tools { display: grid; grid-template-columns: minmax(16rem,1fr) minmax(0,1.45fr) auto; gap: .75rem 1rem; align-items: end; margin-block: .8rem; padding: .9rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: color-mix(in srgb,var(--card) 92%,transparent); }
+  #astrolabe .search-field { display: grid; gap: .35rem; }
+  #astrolabe .search-field label { font-size: .875rem; font-weight: 700; }
+  #astrolabe .search-field input { width: 100%; min-height: 2.9rem; padding: .6rem .75rem; border: 1px solid var(--border); border-radius: var(--radius-md); color: var(--foreground); background: var(--background); font: inherit; font-size: .875rem; }
+  #astrolabe .search-field input:focus { outline: 2px solid var(--ring); outline-offset: 2px; }
+  #astrolabe .status-filters { display: flex; flex-wrap: wrap; gap: .4rem; }
+  #astrolabe .filter-button { min-height: 2.75rem; padding: .5rem .7rem; border: 1px solid var(--border); border-radius: 999px; color: var(--muted-foreground); background: transparent; font: inherit; font-size: .875rem; font-weight: 650; cursor: pointer; }
+  #astrolabe .filter-button:hover, #astrolabe .filter-button:focus-visible { color: var(--foreground); border-color: var(--primary); }
+  #astrolabe .filter-button.is-active { color: var(--primary-foreground); border-color: var(--primary); background: var(--primary); }
+  #astrolabe .map-results { min-width: 6rem; margin: 0; color: var(--muted-foreground); font-size: .875rem; text-align: end; }
+  #astrolabe .status-guide { margin: -.35rem 0 .8rem; color: var(--muted-foreground); font-size: .875rem; }
+  #astrolabe .status-guide summary { width: fit-content; cursor: pointer; color: var(--brand-gold); font-weight: 700; }
+  #astrolabe .status-guide p { margin: .4rem 0 0; color: var(--foreground); line-height: 1.5; }
+  #astrolabe .status-guide p strong { color: var(--brand-gold); }
+  #astrolabe .section-jump { display: grid; grid-template-columns: minmax(11rem,.24fr) minmax(0,1fr); gap: .8rem 1rem; align-items: center; margin-block: .8rem 1rem; padding: .8rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: color-mix(in srgb,var(--card) 72%,transparent); }
+  #astrolabe .section-jump-heading h2 { margin-block-end: 0; font-size: 1rem; line-height: 1.25; }
+  #astrolabe .section-jump-heading .eyebrow { margin-block-end: .15rem; color: var(--brand-gold); }
+  #astrolabe .section-directory { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .4rem; min-width: 0; }
+  #astrolabe .section-directory a { min-height: 2.75rem; display: flex; gap: .45rem; align-items: center; justify-content: space-between; min-width: 0; padding: .55rem .65rem; border: 1px solid var(--border); border-inline-start: 2px solid color-mix(in srgb,var(--brand-gold) 72%,var(--border)); border-radius: var(--radius-md); color: var(--muted-foreground); font-size: .875rem; font-weight: 650; line-height: 1.25; text-decoration: none; }
+  #astrolabe .section-directory a::after { content: "↓"; flex: 0 0 auto; color: var(--brand-gold); }
+  #astrolabe .section-directory a:hover, #astrolabe .section-directory a:focus-visible { color: var(--foreground); border-color: var(--brand-gold); outline: none; }
+  #astrolabe .section-directory a.is-active { color: var(--foreground); border-color: var(--brand-gold); background: color-mix(in srgb,var(--brand-gold) 12%,var(--card)); }
+  #astrolabe .map-workspace { display: grid; grid-template-columns: minmax(0,1fr) minmax(21rem,29rem); gap: 1rem; align-items: start; }
+  #astrolabe .inventory-column { min-width: 0; }
+  #astrolabe .selection-panel { position: sticky; top: 4.8rem; z-index: 30; max-height: calc(100vh - 5.8rem); margin: 0; overflow: auto; backdrop-filter: blur(18px); }
+  #astrolabe .panel-toggle { width: 100%; min-height: 3rem; display: flex; align-items: center; justify-content: space-between; margin-block-end: .8rem; padding: 0 0 .65rem; border: 0; border-block-end: 1px solid var(--border); color: var(--foreground); background: transparent; font: inherit; font-size: .875rem; font-weight: 750; cursor: pointer; }
+  #astrolabe .selected-core { display: grid; grid-template-columns: auto minmax(0,1fr); gap: .9rem; align-items: start; }
+  #astrolabe .selected-astrolabe { width: 3rem; height: 3rem; color: var(--brand-gold); }
   #astrolabe .selected-meta { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; margin-block-end: .25rem; }
-  #astrolabe .layer-label { color: var(--muted-foreground); font-size: .72rem; font-weight: 700; }
+  #astrolabe .layer-label { color: var(--muted-foreground); font-size: .875rem; font-weight: 700; }
   #astrolabe .selection-copy h3 { margin-block-end: .18rem; font-size: clamp(1.12rem,2.6vw,1.55rem); line-height: 1.12; }
   #astrolabe .selected-role { margin-block-end: .25rem; font-weight: 650; line-height: 1.35; }
   #astrolabe .selected-summary { display: -webkit-box; margin-block-end: 0; overflow: hidden; color: var(--muted-foreground); line-height: 1.45; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
   #astrolabe .selection-links { display: flex; flex-wrap: wrap; gap: .35rem; margin-block-start: .45rem; }
-  #astrolabe .evidence-disclosure { color: var(--muted-foreground); font-size: .75rem; line-height: 1.45; }
+  #astrolabe .evidence-disclosure { grid-column: 1/-1; color: var(--muted-foreground); font-size: .875rem; line-height: 1.5; }
   #astrolabe .evidence-disclosure summary { cursor: pointer; color: var(--foreground); font-weight: 700; }
   #astrolabe .evidence-disclosure p { margin: .45rem 0 0; }
-  #astrolabe .relationship-orbits { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin-block-start: .8rem; padding-block-start: .75rem; border-block-start: 1px solid var(--border); }
-  #astrolabe .relationship-side + .relationship-side { padding-inline-start: 1rem; border-inline-start: 1px solid var(--border); }
+  #astrolabe .relationship-orbits { display: grid; grid-template-columns: 1fr; gap: .9rem; margin-block-start: .8rem; padding-block-start: .75rem; border-block-start: 1px solid var(--border); }
+  #astrolabe .relationship-side + .relationship-side { padding-block-start: .8rem; border-block-start: 1px solid var(--border); }
   #astrolabe .side-heading { display: flex; gap: .45rem; align-items: center; justify-content: space-between; margin-block-end: .45rem; }
-  #astrolabe .side-heading h3 { margin-block-end: 0; font-size: .78rem; letter-spacing: .015em; }
+  #astrolabe .side-heading h3 { display: flex; align-items: center; gap: .4rem; margin-block-end: 0; font-size: .875rem; letter-spacing: .015em; }
+  #astrolabe .side-heading .badge { flex: 0 0 auto; }
   #astrolabe .direction-symbol { color: var(--primary); font-size: 1rem; font-weight: 800; }
-  #astrolabe .relation-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .38rem; }
-  #astrolabe .relation-button { position: relative; justify-content: flex-start; min-width: 0; border-inline-start: .22rem solid var(--relation-color); background: color-mix(in srgb,var(--relation-color) 14%,var(--card)); text-align: start; }
-  #astrolabe .relation-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  #astrolabe .relation-toggle { grid-column: 1/-1; justify-content: center; }
-  #astrolabe .no-relations { grid-column: 1/-1; margin-block-end: 0; color: var(--muted-foreground); font-size: .75rem; }
-  #astrolabe .is-hidden { display: none; }
-  #astrolabe .state-active { color: var(--viz-series-3); border-color: color-mix(in srgb,var(--viz-series-3) 45%,var(--border)); background: color-mix(in srgb,var(--viz-series-3) 12%,var(--card)); }
-  #astrolabe .state-progress { color: var(--viz-series-2); border-color: color-mix(in srgb,var(--viz-series-2) 45%,var(--border)); background: color-mix(in srgb,var(--viz-series-2) 12%,var(--card)); }
-  #astrolabe .state-boundary { color: var(--muted-foreground); }
-  #astrolabe .inventory-heading { display: grid; grid-template-columns: minmax(0,1fr) minmax(14rem,32rem); gap: 1rem; align-items: end; margin-block: 1.35rem .65rem; }
-  #astrolabe .inventory-heading h3 { margin-block-end: 0; font-size: clamp(1.2rem,3vw,1.7rem); }
+  #astrolabe .relation-list { display: grid; grid-template-columns: 1fr; gap: .4rem; overflow-y: auto; padding-inline-end: .35rem; scrollbar-gutter: stable; scrollbar-width: thin; scrollbar-color: color-mix(in srgb,var(--brand-gold) 72%,var(--border)) transparent; }
+  #astrolabe .relation-list.is-scrollable { max-height: min(18rem,38vh); overscroll-behavior: contain; }
+  #astrolabe .relation-list.is-scrollable:focus-visible { outline: 2px solid var(--brand-gold); outline-offset: .2rem; }
+  #astrolabe .relation-list::-webkit-scrollbar { width: .55rem; }
+  #astrolabe .relation-list::-webkit-scrollbar-thumb { border-radius: 999px; background: color-mix(in srgb,var(--brand-gold) 72%,var(--border)); }
+  #astrolabe .relation-button { position: relative; width: 100%; justify-content: flex-start; min-width: 0; border-inline-start: .22rem solid var(--relation-color); background: color-mix(in srgb,var(--relation-color) 14%,var(--card)); text-align: start; }
+  #astrolabe .relation-button { display: grid; gap: .15rem; align-items: start; font-size: .875rem; white-space: normal; }
+  #astrolabe .relation-name { color: var(--foreground); font-weight: 700; overflow-wrap: anywhere; }
+  #astrolabe .relation-label { color: color-mix(in srgb,var(--foreground) 78%,var(--muted-foreground)); font-size: .875rem; font-weight: 500; line-height: 1.35; }
+  #astrolabe .no-relations { grid-column: 1/-1; margin-block-end: 0; color: var(--muted-foreground); font-size: .875rem; }
+  #astrolabe .state-current { color: var(--viz-series-3); border-color: color-mix(in srgb,var(--viz-series-3) 45%,var(--border)); background: color-mix(in srgb,var(--viz-series-3) 12%,var(--card)); }
+  #astrolabe .state-development { color: var(--viz-series-1); border-color: color-mix(in srgb,var(--viz-series-1) 45%,var(--border)); background: color-mix(in srgb,var(--viz-series-1) 12%,var(--card)); }
+  #astrolabe .state-planned { color: var(--muted-foreground); }
+  #astrolabe .state-submitted { color: var(--viz-series-5); border-color: color-mix(in srgb,var(--viz-series-5) 45%,var(--border)); background: color-mix(in srgb,var(--viz-series-5) 12%,var(--card)); }
+  #astrolabe .state-awarded { color: var(--viz-series-2); border-color: color-mix(in srgb,var(--viz-series-2) 50%,var(--border)); background: color-mix(in srgb,var(--viz-series-2) 14%,var(--card)); }
+  #astrolabe .landscape-inventory { display: grid; }
+  #astrolabe .inventory-heading { display: grid; grid-template-columns: 1fr; gap: .5rem; align-items: end; margin-block: .35rem .65rem; scroll-margin-top: 5rem; }
+  #astrolabe .inventory-heading-top { display: flex; gap: .75rem; align-items: end; justify-content: space-between; }
+  #astrolabe .inventory-actions { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: flex-end; }
+  #astrolabe .show-details-button { flex: 0 0 auto; }
+  #astrolabe .inventory-heading h2 { margin-block-end: 0; font-size: clamp(1.2rem,3vw,1.7rem); }
   #astrolabe .inventory-heading > p { margin-block-end: 0; color: var(--muted-foreground); line-height: 1.5; }
-  #astrolabe .inventory-layer { display: grid; grid-template-columns: minmax(10rem,14rem) minmax(0,1fr); gap: 1rem; padding-block: 1rem; border-block-start: 1px solid var(--border); }
+  #astrolabe .inventory-layer { display: grid; grid-template-columns: minmax(10rem,14rem) minmax(0,1fr); gap: 1rem; align-items: center; padding-block: .85rem; border-block-start: 1px solid var(--border); scroll-margin-top: 5.5rem; }
   #astrolabe .layer-heading { position: relative; padding-inline-start: .8rem; }
   #astrolabe .layer-heading::before { position: absolute; inset: 0 auto 0 0; width: .18rem; border-radius: 999px; background: var(--layer-color); content: ""; }
   #astrolabe .inventory-layer[data-accent="foundations"] { --layer-color: var(--viz-series-5); }
@@ -155,11 +260,14 @@
   #astrolabe .inventory-layer[data-accent="audiences"] { --layer-color: var(--viz-series-2); }
   #astrolabe .inventory-layer[data-accent="funding"] { --layer-color: var(--viz-series-2); }
   #astrolabe .inventory-layer[data-accent="hosts"] { --layer-color: var(--viz-series-6); }
-  #astrolabe .layer-index { display: block; margin-block-end: .18rem; color: var(--layer-color); font-size: .66rem; font-weight: 800; letter-spacing: .08em; }
   #astrolabe .layer-heading h3 { margin-block-end: .25rem; font-size: 1rem; }
-  #astrolabe .layer-heading p { margin-block-end: 0; color: var(--muted-foreground); font-size: .78rem; line-height: 1.45; }
-  #astrolabe .node-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(9.5rem,100%),1fr)); gap: .5rem; align-content: start; }
-  #astrolabe .node-button { justify-content: flex-start; min-width: 0; background: color-mix(in srgb,var(--layer-color) 11%,var(--card)); text-align: start; }
+  #astrolabe .layer-heading p { margin-block-end: 0; color: var(--muted-foreground); font-size: .875rem; line-height: 1.45; }
+  #astrolabe .node-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(9.5rem,100%),1fr)); gap: .5rem; align-content: start; overflow-y: auto; padding-inline-end: .4rem; scrollbar-gutter: stable; scrollbar-width: thin; scrollbar-color: color-mix(in srgb,var(--brand-gold) 72%,var(--border)) transparent; }
+  #astrolabe .node-grid.is-scrollable { max-height: min(24rem,58vh); overscroll-behavior: contain; }
+  #astrolabe .node-grid.is-scrollable:focus-visible { outline: 2px solid var(--brand-gold); outline-offset: .2rem; }
+  #astrolabe .node-grid::-webkit-scrollbar { width: .55rem; }
+  #astrolabe .node-grid::-webkit-scrollbar-thumb { border-radius: 999px; background: color-mix(in srgb,var(--brand-gold) 72%,var(--border)); }
+  #astrolabe .node-button { display: grid; gap: .1rem; align-items: start; justify-content: stretch; min-width: 0; background: color-mix(in srgb,var(--layer-color) 11%,var(--card)); font-size: .875rem; text-align: start; }
   #astrolabe .node-button[data-bearing="current"] { --bearing-color: var(--viz-series-3); }
   #astrolabe .node-button[data-bearing="lineage"] { --bearing-color: var(--viz-series-5); }
   #astrolabe .node-button[data-bearing="funding"] { --bearing-color: var(--viz-series-2); }
@@ -168,32 +276,54 @@
   #astrolabe .node-button[data-direction="incoming"] { box-shadow: inset .2rem 0 var(--bearing-color); }
   #astrolabe .node-button[data-direction="outgoing"] { box-shadow: inset -.2rem 0 var(--bearing-color); }
   #astrolabe .node-button[data-direction="both"] { box-shadow: inset .2rem 0 var(--bearing-color), inset -.2rem 0 var(--bearing-color); }
-  #astrolabe .node-name { overflow-wrap: anywhere; }
-  #astrolabe .landscape-footer { display: grid; gap: .35rem; margin-block-start: 1rem; padding-block-start: 1rem; border-block-start: 1px solid var(--border); color: var(--muted-foreground); font-size: .72rem; line-height: 1.5; }
+  #astrolabe .node-name { color: var(--foreground); font-weight: 700; overflow-wrap: anywhere; }
+  #astrolabe .node-status { color: color-mix(in srgb,var(--foreground) 78%,var(--muted-foreground)); font-size: .875rem; font-weight: 500; }
+  #astrolabe .search-match-label { width: fit-content; margin-block-start: .15rem; padding: .12rem .35rem; border: 1px solid var(--border); border-radius: 999px; color: var(--muted-foreground); background: color-mix(in srgb,var(--background) 74%,transparent); font-size: .875rem; font-weight: 700; line-height: 1.2; }
+  #astrolabe .node-button[data-search-match="name"] { border-color: color-mix(in srgb,var(--primary) 72%,var(--border)); }
+  #astrolabe .node-button[data-search-match="name"] .search-match-label { color: var(--primary); border-color: color-mix(in srgb,var(--primary) 55%,var(--border)); }
+  #astrolabe .landscape-footer { display: grid; gap: .35rem; margin-block-start: 1rem; padding-block: 1rem; border-block-start: 1px solid var(--border); color: var(--muted-foreground); font-size: .875rem; line-height: 1.5; }
   #astrolabe .landscape-footer p { margin-block-end: 0; }
+  @media (max-width:900px) {
+    #astrolabe .map-tools { grid-template-columns: 1fr; align-items: start; }
+    #astrolabe .map-results { text-align: start; }
+    #astrolabe .map-workspace { grid-template-columns: 1fr; }
+    #astrolabe .selection-panel { position: fixed; inset: auto .65rem .65rem; z-index: 80; width: auto; max-height: min(78vh,44rem); transform: translateY(calc(100% - 4.2rem)); transition: transform .2s ease; box-shadow: 0 1.25rem 4rem rgb(0 0 0 / 45%); }
+    #astrolabe .panel-toggle { position: sticky; top: 0; z-index: 2; background: color-mix(in srgb,var(--card) 96%,transparent); }
+    #astrolabe .selection-panel.is-open { transform: translateY(0); }
+    #astrolabe .show-details-button { display: none !important; }
+    #astrolabe .inventory-column { padding-block-end: 4.5rem; }
+    #astrolabe .section-directory { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  }
+  @media (min-width:901px) {
+    #astrolabe .map-workspace.is-details-hidden { grid-template-columns: minmax(0,1fr); }
+    #astrolabe .map-workspace.is-details-hidden .selection-panel { display: none; }
+  }
   @media (max-width:736px) {
     #astrolabe .landscape-header, #astrolabe .inventory-heading, #astrolabe .inventory-layer { grid-template-columns: 1fr; }
     #astrolabe .landscape-metrics { justify-content: start; }
-    #astrolabe .selected-core { grid-template-columns: auto minmax(0,1fr); }
-    #astrolabe .evidence-disclosure { grid-column: 1/-1; }
-    #astrolabe .selection-panel { top: 4.25rem; height: 28.75rem; }
+    #astrolabe .section-jump { grid-template-columns: 1fr; }
   }
   @media (max-width:520px) {
     #astrolabe .site-bar { align-items: flex-start; }
-    #astrolabe .site-links { gap: .35rem .65rem; }
+    #astrolabe .site-links { flex-basis: 100%; gap: .2rem .65rem; justify-content: flex-start; }
     #astrolabe .title-lockup { align-items: flex-start; }
     #astrolabe .astrolabe-emblem { flex-basis: 3.3rem; width: 3.3rem; height: 3.3rem; }
     #astrolabe .landscape-metrics { gap: .55rem; white-space: normal; }
-    #astrolabe .relationship-orbits { grid-template-columns: 1fr; gap: .65rem; }
-    #astrolabe .relationship-side + .relationship-side { padding-block-start: .65rem; padding-inline-start: 0; border-block-start: 1px solid var(--border); border-inline-start: 0; }
     #astrolabe .selected-astrolabe { width: 2.35rem; height: 2.35rem; }
     #astrolabe .selected-summary { -webkit-line-clamp: 2; }
-    #astrolabe .selection-panel { top: 4.75rem; height: 33.25rem; }
-    #astrolabe .relation-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    #astrolabe .landscape-metrics { grid-template-columns: repeat(3,minmax(0,1fr)); width: 100%; }
+    #astrolabe .landscape-metrics span { white-space: normal; }
+    #astrolabe .astrolabe-hero img { min-height: 11rem; object-fit: cover; object-position: center; }
+    #astrolabe .section-directory { grid-template-columns: 1fr; }
+    #astrolabe .status-filters { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); width: 100%; }
+    #astrolabe .filter-button { width: 100%; }
+    #astrolabe .map-results { width: 100%; min-width: 0; }
+    #astrolabe .inventory-heading-top { align-items: flex-start; }
+    #astrolabe .inventory-layer { scroll-margin-top: 7.5rem; }
+    #astrolabe .node-grid.is-scrollable { max-height: min(30rem,54vh); }
+    #astrolabe .selection-panel { inset: auto .35rem .35rem; max-height: min(74vh,40rem); }
   }
-  #astrolabe .selection-panel:has(.evidence-disclosure[open]),
-  #astrolabe .selection-panel:has(.relation-toggle[aria-expanded="true"]) { height: auto; }
-  @media (prefers-reduced-motion:reduce) { #astrolabe * { scroll-behavior: auto !important; } }
+  @media (prefers-reduced-motion:reduce) { #astrolabe * { scroll-behavior: auto !important; transition: none !important; } }
 </style>
 
 <script>
@@ -206,21 +336,21 @@
   const R = (from, to, type, label) => ({from, to, type, label});
 
   const groups = [
-    {id:'foundations', name:'Purpose & governance', accent:'foundations', description:'Why the ecosystem exists and how people, AI, and decisions remain accountable.', ids:['wizard','lifefirst','compass','kempo','spellwire']},
-    {id:'platform', name:'Shared platform & evidence', accent:'platform', description:'Runtime, packaging, data, knowledge, quality, distribution, source, and planning systems.', ids:['arcane','arcaneCore','packaging','arcaneSdk','dbopfs','dbopfsStudio','toshokann','vanillatest','ax','github','monday']},
-    {id:'models', name:'Local model families', accent:'models', description:'Purpose-built local aliases and a visible example built on a TWiN model.', ids:['precrisisModels','bossModels','murica']},
-    {id:'products', name:'Products & workspaces', accent:'products', description:'User-facing applications for health, knowledge, safety, law, investigation, and decisions.', ids:['precrisis','warrior','boss','scamurai','redress','sentinel','sde']},
-    {id:'programs', name:'Programs, services & partners', accent:'programs', description:'Human delivery, research, support, nonprofit work, faith pathways, and operating partners.', ids:['zsf','veteranProgram','veteranServices','mhSupport','goodJuju','wizardsEgress','cosmicComforts','churchCampus','faithProgram','deaReadiness','hrvcc','syndg']},
-    {id:'audiences', name:'People, institutions & impact', accent:'audiences', description:'The broad horizon—reached through specific, bounded deployments rather than one giant launch.', ids:['lives','veterans','military','specialForces','schools','libraries','entrepreneurs','chambers','legalJustice','cities','publicSafety','fusionCenters','isac','openCommunity','recruitingEthics','scamPrevention','childProtection','survivorSafety']},
-    {id:'funding', name:'Funding & market readiness', accent:'funding', description:'Confirmed awards and submissions separated from preparation, screening, and watchlists.', ids:['centerpoint','nsf','nato','googleAdGrant','federalReadiness','prime','nih','afwerx','ussocom','goldenDome','houstonFoundation','localGrants','bossFunding','ramp']},
-    {id:'hosts', name:'Native hosts & external systems', accent:'hosts', description:'Operating systems, model providers, human support, policy audiences, and enterprise foundations.', ids:['ntHost','linuxHost','androidHost','ollama','openai','support','senate','enterprise']}
+    {id:'purpose', name:'Purpose & standards', accent:'foundations', description:'Why TWiN exists and how consequential systems remain accountable to people.', ids:['wizard','lifefirst','compass','kempo']},
+    {id:'technology', name:'Shared technology', accent:'platform', description:'The reusable communication, runtime, packaging, data, knowledge, quality, source, and planning foundations.', ids:['spellwire','arcane','arcaneCore','packaging','arcaneSdk','dbopfs','dbopfsStudio','toshokann','vanillatest','ax','github','monday']},
+    {id:'applications', name:'Applied systems', accent:'products', description:'Purpose-built models and working environments for health, knowledge, safety, law, investigation, and decisions.', ids:['precrisisModels','bossModels','murica','precrisis','warrior','boss','scamurai','redress','sentinel','sde']},
+    {id:'programs', name:'Programs & services', accent:'programs', description:'Human delivery, research, navigation, support, resilience, safety, and carefully bounded future pathways.', ids:['veteranProgram','veteranServices','mhSupport','goodJuju','wizardsEgress','cosmicComforts','faithProgram','deaReadiness']},
+    {id:'organizations', name:'Organizations & partners', accent:'models', description:'Separate organizations, applicants, prospective hosts, and operating partners connected to defined work.', ids:['zsf','churchCampus','hrvcc','syndg']},
+    {id:'missions', name:'People & public missions', accent:'audiences', description:'The people, institutions, and intended public outcomes reached through bounded applications and programs.', ids:['lives','veterans','military','specialForces','schools','libraries','entrepreneurs','chambers','legalJustice','cities','publicSafety','fusionCenters','isac','openCommunity','recruitingEthics','scamPrevention','childProtection','survivorSafety']},
+    {id:'evidence', name:'Evidence, funding & readiness', accent:'funding', description:'Confirmed awards and submissions kept distinct from preparation, screening, watchlists, and intended pursuits.', ids:['centerpoint','nsf','nato','googleAdGrant','federalReadiness','prime','nih','afwerx','ussocom','goldenDome','houstonFoundation','localGrants','bossFunding','ramp']},
+    {id:'infrastructure', name:'Infrastructure & external systems', accent:'hosts', description:'Native hosts, model providers, human-support routes, policy pathways, and future enterprise foundations.', ids:['ntHost','linuxHost','androidHost','ollama','openai','support','senate','enterprise']}
   ];
 
   const nodes = [
     N('wizard','foundations','The Wizard Nexus','Current','Portfolio steward and responsible-AI ecosystem','Coordinates TWiN products, platforms, programs, community work, and funding while preserving the boundaries of partners, applicants, and nonprofits.','Current GitHub organization, product repositories, operating records, and owner direction.'),
     N('lifefirst','foundations','Life First Framework','Foundational','Portfolio priority: life, dignity, and agency before corporate convenience or profit','When cost and preventing foreseeable death conflict, life wins. In the owner’s recall example, even two potentially lethal packages justify recalling the full run; settlement math never outranks preventable human loss.','Owner-stated portfolio principle plus an independent public Life First framework. Implementation depth varies by product.'),
     N('compass','foundations','TWiN Compass','Verified','Ethical, behavioral-health, and policy foundation for purpose-built AI','Provides a moral, culturally aware, trauma-informed base for model derivatives, explainability, and responsible decision support.','Versioned source kit, public materials, repository evidence, and explicit use in current concepts.'),
-    N('kempo','foundations','KEMPO','Planning','Morals, ethics, testing, human confirmation, and after-action learning method','Tests model behavior and strengthens accountable human learning through Knowledge, Empower, Monitor, Prevent, and Optimize.','Documented method and repository metadata; full product implementation remains in planning.'),
+    N('kempo','foundations','KEMPO','Current','Ethical evaluation, testing, human confirmation, and after-action learning discipline','Tests model behavior and strengthens accountable human learning through Knowledge, Empower, Monitor, Prevent, and Optimize.','Published philosophy, method, model inventory, scoring structure, completed evaluation runs awaiting scoring, and controlled research-access pathway as of August 31, 2026.'),
     N('spellwire','foundations','SpellWire','Operational','AI-to-AI and human-to-AI communication, coordination, and audit layer','Enables governed communication among people and AI systems while carrying requests, evidence, approvals, decisions, and handoffs across TWiN.','Git-backed append-only message bus, identities, threads, validators, GitHub Actions/Pages, and optional Monday identity lookup.'),
 
     N('arcane','platform','ARCANE OS','Development','Governed AI-native operating environment and application platform','Supplies shared capabilities, memory, local AI, communications, packaging, and native-host boundaries for the TWiN application ecosystem.','Substantive current main checkout with packaged apps, native host bundles, tests, and documentation.'),
@@ -239,35 +369,35 @@
     N('bossModels','models','BOSS LLM family','Development','Managed local librarian model aliases for BOSS','Five BOSS-owned aliases provide hardware-aware local readiness, separate from the BOSS corpus and Toshokann foundation.','ARCANE declares BOSS-LIBRARIAN:3b, 8b, 12b, 26b, and 120b.'),
     N('murica','models',"’MURICA LLM",'Operational','Public example built on top of a TWiN model','MURICA is a derivative of TWiN Compass—not the other way around. Its harmless parade persona makes the model-building pattern visible.','Runnable public Ollama wrapper and Pages site with twin-compass:26b as the explicit base.'),
 
-    N('precrisis','products','PreCrisis.ai','Development','Earlier-intervention, human-supported behavioral-health workspace','Supports reflection, risk awareness, recovery, readiness, and accountable next steps before crisis. Intended impacts include suicide-risk reduction, PTSD-aware support, veteran services, military and special-operations resilience, and ethical workforce decisions; it is non-diagnostic.','Packaged ARCANE app, public preview, managed models, and current program blueprints. Outcomes require governed evaluation.'),
-    N('warrior','products','Warrior Spirit Companion','Development','Veteran-oriented whole-person wellness companion','A veteran-facing implementation of PreCrisis modules for reflection, reports, resources, and human crisis handoff.','Packaged v0.1.0 ARCANE app under a separate identity.'),
+    N('precrisis','products','PreCrisis.ai','Development','Earlier-intervention, human-supported behavioral-health workspace','Supports reflection, risk awareness, recovery, readiness, and accountable next steps before crisis. Intended impacts include suicide-risk reduction, PTSD-aware support, Veteran services, military and special-operations resilience, and ethical workforce decisions; it is non-diagnostic.','Packaged ARCANE app, public preview, managed models, and current program blueprints. Outcomes require governed evaluation.'),
+    N('warrior','products','Warrior Spirit Companion','Development','Veteran-oriented whole-person wellness companion','A Veteran-facing implementation of PreCrisis modules for reflection, reports, resources, and human crisis handoff.','Packaged v0.1.0 ARCANE app under a separate identity.'),
     N('boss','products','BOSS Libraries','Verified','Business knowledge, education, library, and referral product','Grounds guidance in reviewed resources and offers a practical next action for entrepreneurs, chambers, libraries, schools, and workforce partners.','Packaged v1.1.10 app, verified 500-record corpus, HRVCC pilot evidence, and managed models.'),
     N('scamurai','products','Scamurai','Development','Scam and abuse monitoring, detection, and human-reviewed intervention suite','Explains suspicious-message signals and prepares privacy-safe trusted review without autonomous sending, accusations, or enforcement.','Working v0.1.0 ARCANE application and repository description.'),
     N('redress','products','Redress','Development','Record-grounded legal workbench','Supports provenance, source-cited analysis, drafting, research, argument, and hearing preparation for people and legal institutions.','Implemented ARCANE browser app; enterprise controls remain incomplete.'),
     N('sentinel','products','Sentinel','Development','Evidence-driven investigative intelligence platform','Formerly Investigator: a provenance-first workspace for chronology, relationship mapping, requests, and reports. It helps accountable investigators pursue lawful evidence; it does not determine guilt.','Owner naming correction, implemented ARCANE shell, and Sentinel repository.'),
     N('sde','products','Synthetic Decision Environment','Development','Provenance-first decision exercise and operational-analysis workbench','Builds evidence, contradictions, gaps, courses of action, and human decision locks for exercises, critical infrastructure, government, military, and special operations.','Packaged v0.1.0 demo plus funding concepts; no live command authority.'),
 
-    N('zsf','programs','Zen Sentry Foundation (ZSF)','Current','Separately governed nonprofit for veteran, resilience, and community support','Develops veteran resilience, early support, navigation, and community-service programs while remaining legally distinct from TWiN and other entities.','Current grant records, Monday boards, public materials, and CenterPoint award notice.'),
-    N('veteranProgram','programs','Zen Sentry Veteran Resiliency & Early Support Program','Awarded','Funded veteran peer-support, navigation, referral, and resilience program','The exact CenterPoint-funded program for Houston-area veteran resilience and early human support. Product participation was not funded or endorsed by the award.','CenterPoint awarded $6,000 on June 22, 2026; scope must be rebaselined from the larger request.'),
-    N('veteranServices','programs','Veteran Services','Planning','Housing, benefits, transport, crisis, rehabilitation, and care navigation','Helps veterans navigate concrete needs independently of religion, research participation, data sharing, or psychedelic access.','CenterPoint delivery planning and the separation architecture for drug-free support.'),
+    N('zsf','programs','Zen Sentry Foundation (ZSF)','Current','Separately governed nonprofit for Veteran, resilience, and community support','Develops Veteran resilience, early support, navigation, and community-service programs while remaining legally distinct from TWiN and other entities.','Current grant records, Monday boards, public materials, and CenterPoint award notice.'),
+    N('veteranProgram','programs','Zen Sentry Veteran Resiliency & Early Support Program','Awarded','Funded Veteran peer-support, navigation, referral, and resilience program','The exact CenterPoint-funded program for Houston-area Veteran resilience and early human support. Product participation was not funded or endorsed by the award.','CenterPoint awarded $6,000 on June 22, 2026; scope must be rebaselined from the larger request.'),
+    N('veteranServices','programs','Veteran Services','Planning','Housing, benefits, transport, crisis, rehabilitation, and care navigation','Helps Veterans navigate concrete needs independently of religion, research participation, data sharing, or psychedelic access.','CenterPoint delivery planning and the separation architecture for drug-free support.'),
     N('mhSupport','programs','Mental Health Support','Planning','Peer support, earlier intervention, professional referral, and human escalation','Spans resilience, peer connection, professional referral, crisis routing, and follow-up without claiming autonomous care or diagnosis.','CenterPoint design plus PreCrisis and Warrior Spirit boundaries.'),
     N('goodJuju','programs','Operation Good JuJu','Current','Origin program for Sentinel and Redress','The portfolio work from which the Sentinel investigative platform and Redress legal workbench emerged.','Owner direction and active Monday board; sensitive details remain sanitation-gated.'),
-    N('wizardsEgress','programs','Wizard’s Egress','Blueprint','Survivor-centered safety, housing, and accountable escalation platform','Aims to match survivors—including children, pets, and veterans—to safe housing and human help using encrypted, privacy-aware workflows, Life First escalation, and host safeguards.','Current Google Drive blueprint and planning; partners and implementation remain to be established.'),
+    N('wizardsEgress','programs','Wizard’s Egress','Blueprint','Survivor-centered safety, housing, and accountable escalation platform','Aims to match survivors—including children, pets, and Veterans—to safe housing and human help using encrypted, privacy-aware workflows, Life First escalation, and host safeguards.','Current Google Drive blueprint and planning; partners and implementation remain to be established.'),
     N('cosmicComforts','programs','Cosmic Comforts','Blueprint','Hybrid access and evidence-building program for qualitative therapies','Pairs approved practitioners with a separate PreCrisis-supported debrief to combine quantitative measures, qualitative experience, distress flags, and human review for under-researched complementary, spiritual, consciousness-oriented, and experiential therapies.','Current Google Drive blueprint. It does not authorize illegal drug use, diagnose independently, or provide crisis care by itself.'),
-    N('churchCampus','programs','Church & Retreat Campus (Rosner)','Planning','Prospective physical host for retreat, survivor, wellness, and community programs','Could host Cosmic Comforts, Wizard’s Egress, ZSF work, and approved support programs if property, governance, insurance, licensing, and program boundaries are completed.','Owner direction plus property-underwriting records; those records do not establish an operating church or authority.'),
+    N('churchCampus','programs','Church & Retreat Campus (Roesner)','Planning','Prospective physical host for retreat, survivor, wellness, and community programs','Could host Cosmic Comforts, Wizard’s Egress, ZSF work, and approved support programs if property, governance, insurance, licensing, and program boundaries are completed.','Owner direction plus property-underwriting records; those records do not establish an operating church or authority.'),
     N('faithProgram','programs','Faith & Religious Program','Planning','Proposed spiritual, referral, and RFRA workstream','A possible legal and spiritual vehicle connecting faith communities, Cosmic Comforts, Egress, ZSF referrals, and a carefully separated psychedelic exemption pathway.','Owner direction and counsel-preparation materials; entity, doctrine, governance, applicant, and roles remain unverified.'),
     N('deaReadiness','programs','Psychedelic Support · RFRA / DEA Readiness','Preparation','Religious-exemption, research, navigation, measurement, and safety planning','Keeps RFRA religious, clinical, and research routes separate. PreCrisis is limited to navigation, measurement, follow-up, distress flags, and human escalation—not dosing, prescribing, distribution, or legal clearance.','Counsel handoff: 98 of 99 requirements not started and all 13 gates blocked as of August 2, 2026. No exemption exists.'),
-    N('hrvcc','programs','Houston Regional Veterans Chamber of Commerce','Current','BOSS pilot partner and proposed veteran-entrepreneur program lead','Connects veteran entrepreneurs, education, mentors, venue, referrals, and outreach around BOSS while remaining a separate organization.','BOSS pilot evidence and current PRIME preparation records.'),
+    N('hrvcc','programs','Houston Regional Veterans Chamber of Commerce','Current','BOSS pilot partner and proposed Veteran-entrepreneur program lead','Connects Veteran entrepreneurs, education, mentors, venue, referrals, and outreach around BOSS while remaining a separate organization.','BOSS pilot evidence and current PRIME preparation records.'),
     N('syndg','programs','Synthetic Decision Group Inc.','Current','Applicant and commercialization team for decision-environment concepts','Connects SDE and bounded technologies to NSF, NATO, and other defense and infrastructure opportunities.','Named NSF applicant and tracked NATO DIANA applicant team.'),
 
     N('lives','audiences','Lives Protected · Suicide Prevention','Intended impact','Earlier awareness, accountable escalation, and reduced crisis harm','The north star is saving and improving lives. PreCrisis and human services aim to notice concerning change earlier and route people toward real support; they do not guarantee prevention.','Owner mission, product design, and program blueprints; impact requires ethical measurement.'),
     N('veterans','audiences','Veterans & Military Families','Current audience','Resilience, navigation, housing, wellness, opportunity, and continuity of care','Reached through ZSF, the funded program, Warrior Spirit, PreCrisis, HRVCC, BOSS, and future evidence programs.','Current award, program, product, and partnership records.'),
-    N('military','audiences','Military & Defense Teams','Target audience','Readiness, resilience, ethical decisions, knowledge, and operational analysis','A bounded audience for PreCrisis, Compass, KEMPO, SDE, ARCANE, AX private archives, and veteran-transition work. Human judgment and lawful command authority stay outside the tools.','Product direction and defense opportunity materials; deployments are proposal-specific.'),
+    N('military','audiences','Military & Defense Teams','Target audience','Readiness, resilience, ethical decisions, knowledge, and operational analysis','A bounded audience for PreCrisis, Compass, KEMPO, SDE, ARCANE, AX private archives, and Veteran-transition work. Human judgment and lawful command authority stay outside the tools.','Product direction and defense opportunity materials; deployments are proposal-specific.'),
     N('specialForces','audiences','Special Operations Forces','Target audience','Stress, recovery, decompression, readiness, and decision support','A focused path for performance support, PTSD-aware reflection, moral-injury reduction, and exercises—never autonomous targeting or eligibility decisions.','Owner direction plus PreCrisis and USSOCOM-aligned preparation.'),
     N('schools','audiences','Schools & Education','Target audience','Wellness, knowledge, ethical AI, early support, and learning tools','A potential context for BOSS education, PreCrisis support, ARCANE apps, and a future ED/IES BOSS route.','Product direction and funding watchlist; no systemwide deployment claim.'),
     N('libraries','audiences','Libraries & Knowledge Institutions','Target audience','Trusted access, local knowledge, archives, research, and community learning','Toshokann and BOSS can power governed catalogs, local archives, referrals, and community information.','Current product capabilities plus owner-described institutional direction.'),
     N('entrepreneurs','audiences','Entrepreneurs & Small Businesses','Current audience','Practical guidance, education, referrals, technology, and capital readiness','BOSS and HRVCC provide the entry point; chambers, workforce partners, grants, and AX expand the path over time.','BOSS corpus and pilot evidence plus HRVCC and PRIME planning.'),
-    N('chambers','audiences','Chambers of Commerce','Current audience','Local business networks, veteran entrepreneurship, education, and referrals','HRVCC is the current anchor, with BOSS extending to other chambers one deployment at a time.','Confirmed HRVCC pilot relationship and BOSS planning.'),
+    N('chambers','audiences','Chambers of Commerce','Current audience','Local business networks, Veteran entrepreneurship, education, and referrals','HRVCC is the current anchor, with BOSS extending to other chambers one deployment at a time.','Confirmed HRVCC pilot relationship and BOSS planning.'),
     N('legalJustice','audiences','Lawyers, Judges & Courts','Target audience','Evidence-grounded legal work, hearing preparation, and accountable case understanding','Redress and Sentinel improve provenance, chronology, citations, and review without replacing counsel, judges, due process, or court systems.','Product implementations and RAMP architecture planning.'),
     N('cities','audiences','Cities, Counties & States','Target audience','Public services, grants, legal systems, resilience, knowledge, and exercises','Reached through local grants and bounded deployments of BOSS, Redress, Sentinel, SDE, Toshokann, and enterprise integrations.','Grant pipeline and proposal architecture; no production city integration claimed.'),
     N('publicSafety','audiences','Evidence-Led Public Safety','Target audience','Lawful investigations, accountable reporting, prevention, and human decisions','Represents the “catch bad actors” mission through evidence and due process: investigators review sources, authorities decide, and systems never automate guilt or punishment.','Sentinel, Scamurai, Egress, Redress, and SDE direction; agency use remains deployment-specific.'),
@@ -279,7 +409,7 @@
     N('childProtection','audiences','Child Exploitation Prevention & Investigation','Target impact','Prevention, survivor safety, lawful evidence, referrals, and accountable investigation','Represents prevention and investigation of crimes against children without sensational labels, autonomous accusations, or vigilante action.','Owner direction and product/program capabilities; specialized safeguards, partners, and protocols remain required.'),
     N('survivorSafety','audiences','Survivor Safety · DV & Trafficking Response','Target impact','Safe housing, trusted contacts, referrals, privacy, and human escalation','Wizard’s Egress is the primary concept, with Life First and PreCrisis supporting governed risk awareness and handoff.','Egress blueprint; no claim of shelter ownership or autonomous rescue operations.'),
 
-    N('centerpoint','funding','CenterPoint Energizing Veteran Resilience Grant','Awarded','$6,000 award to ZSF for its named veteran early-support program','The first verified ZSF award. CenterPoint is the grantmaker—not a technology endorser—and the award does not itself fund or deploy ARCANE, BOSS, PreCrisis, or Warrior Spirit.','Award notice dated June 22, 2026 and current grant records.'),
+    N('centerpoint','funding','CenterPoint Energizing Veteran Resilience Grant','Awarded','$6,000 award to ZSF for its named Veteran early-support program','The first verified ZSF award. CenterPoint is the grantmaker—not a technology endorser—and the award does not itself fund or deploy ARCANE, BOSS, PreCrisis, or Warrior Spirit.','Award notice dated June 22, 2026 and current grant records.'),
     N('nsf','funding','NSF Project Pitch 00121051 · Living Port Intelligence','Submitted','Emerging Technologies SBIR/STTR project pitch','A submitted, not awarded, pitch by Synthetic Decision Group for a human-governed port concept using ARCANE, Compass, KEMPO, SDE, and aggregate non-clinical PreCrisis indicators.','Gmail confirmation and August 13 Monday update; feedback pending and no pitch-stage award amount.'),
     N('nato','funding','NATO DIANA 2027 · SYNDG Team','Submitted','Tracked NATO challenge submission','A tracker-recorded submission for an SDE-centered demonstrator with TWiN governance and non-diagnostic readiness signals. Funding remains conditional on selection.','TWiN Funding Pipeline; portal receipt or submission ID still needs to be saved.'),
     N('googleAdGrant','funding','Google Ad Grants · Risen Warriors Foundation','Approved in-kind','Approved advertising support tied to the earlier RWF entity','The approved $10,000-per-month in-kind account was later mapped to PreCrisis, TWiN consulting, KEMPO, and defense offerings. It is not cash and not ZSF’s award.','June 2025 Gmail approval for RWF and March 2026 strategy. The separate ZSF route is blocked.'),
@@ -289,8 +419,8 @@
     N('afwerx','funding','AFWERX Specific Topics','Screening','Air Force topic-matched human-performance route','Pursue only when an exact open topic and customer match readiness, behavioral health, or decision-support capabilities.','Current weekly grant sprint; no exact topic, customer, or submission claimed.'),
     N('ussocom','funding','USSOCOM Human Performance BAA','Screening','Special-operations biomedical and human-performance route','A preparation path for bounded PreCrisis resilience, recovery, decompression, and performance research with human oversight.','Current opportunity screening; no submission or award.'),
     N('goldenDome','funding','Golden Dome for America · CSO Lead','New lead','Defense technical-alignment opportunity','Synthetic Decision Group is the proposed respondent, with SDE integrating TWiN responsible-AI governance and non-diagnostic PreCrisis readiness concepts.','August 13 Gmail lead and technical alignment only; no white paper or submission.'),
-    N('houstonFoundation','funding','The Houston Foundation · Oct. 8 Cycle','Pursuing','Local foundation route for ZSF and bounded pilots','An active pursuit with eligibility verification open. Concepts include veteran/community services and a possible ZSF-led information pilot using BOSS as a vendor tool.','Current ZSF and BOSS funding pipelines; not submitted or awarded.'),
-    N('localGrants','funding','Local, City & Texas Grant Pipeline','Screening / watchlist','Bounded community, veteran, wellness, education, and resilience opportunities','Includes Montgomery County, Walmart Spark Good, Military-Civilian, Herzstein, Moody, Dunn, Texas Veterans Commission, and future city/state opportunities—each gated by fit and receipts.','Current weekly grant sprint and Monday pipelines; no additional confirmed submission or award.'),
+    N('houstonFoundation','funding','The Houston Foundation · Oct. 8 Cycle','Pursuing','Local foundation route for ZSF and bounded pilots','An active pursuit with eligibility verification open. Concepts include Veteran/community services and a possible ZSF-led information pilot using BOSS as a vendor tool.','Current ZSF and BOSS funding pipelines; not submitted or awarded.'),
+    N('localGrants','funding','Local, City & Texas Grant Pipeline','Screening / watchlist','Bounded community, Veteran, wellness, education, and resilience opportunities','Includes Montgomery County, Walmart Spark Good, Military-Civilian, Herzstein, Moody, Dunn, Texas Veterans Commission, and future city/state opportunities—each gated by fit and receipts.','Current weekly grant sprint and Monday pipelines; no additional confirmed submission or award.'),
     N('bossFunding','funding','BOSS Funding Pipeline','Screening / watchlist','Training, workforce, social-service, and education-technology pathways','Includes TWC Skills for Small Business, Skills Development, Self-Sufficiency, Houston Foundation, and future ED/IES SBIR.','Current BOSS pipeline; no BOSS item is submitted or awarded.'),
     N('ramp','funding','RAMP 228705','Planning','Conditional enterprise legal-systems opportunity','Positions Redress and Sentinel as specialist modules over a future proven case and document-management foundation.','Bid-readiness materials only; not a product, award, or implemented city integration.'),
 
@@ -306,21 +436,25 @@
 
   const projectLinks = {
     wizard:[
-      {label:'TWiN website ↗', url:'https://www.thewizardnexus.com/'},
-      {label:'GitHub organization ↗', url:'https://github.com/TheWizardNexus'},
-      {label:'Astrolabe live site ↗', url:'https://thewizardnexus.github.io/Astrolabe/'}
+      {label:'TWiN Home ↗', url:'https://thewizardnexus.github.io/TheWizardNexus.com/'},
+      {label:'Contact TWiN ↗', url:'https://thewizardnexus.github.io/TheWizardNexus.com/contact.html'}
     ],
+    lifefirst:[{label:'Life First Framework ↗', url:'https://riaevangelist.github.io/life-first-framework/'}],
     compass:[
-      {label:'Live site ↗', url:'https://thewizardnexus.github.io/TWiN-Compass/'},
-      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/TWiN-Compass'}
+      {label:'TWiN Compass ↗', url:'https://thewizardnexus.github.io/TWiN-Compass/'},
+      {label:'Repository ↗', url:'https://github.com/TheWizardNexus/TWiN-Compass'}
+    ],
+    kempo:[
+      {label:'KEMPO Home ↗', url:'https://thewizardnexus.github.io/KEMPO/'},
+      {label:'KEMPO Method ↗', url:'https://thewizardnexus.github.io/KEMPO/method.html'}
     ],
     spellwire:[
-      {label:'Live site ↗', url:'https://thewizardnexus.github.io/SpellWire/'},
-      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/SpellWire'}
+      {label:'SpellWire ↗', url:'https://thewizardnexus.github.io/SpellWire/'},
+      {label:'Repository ↗', url:'https://github.com/TheWizardNexus/SpellWire'}
     ],
     arcane:[
-      {label:'Live site ↗', url:'https://thewizardnexus.github.io/ARCANE-OS/'},
-      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/ARCANE-OS'}
+      {label:'ARCANE OS ↗', url:'https://thewizardnexus.github.io/ARCANE-OS/'},
+      {label:'Repository ↗', url:'https://github.com/TheWizardNexus/ARCANE-OS'}
     ],
     arcaneSdk:[{label:'Repository ↗', url:'https://github.com/TheWizardNexus/arcane-os-sdk'}],
     dbopfs:[
@@ -332,8 +466,8 @@
       {label:'Repository ↗', url:'https://github.com/TheWizardNexus/DBOPFS-Studio'}
     ],
     toshokann:[
-      {label:'Live site ↗', url:'https://thewizardnexus.github.io/Toshokann/'},
-      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Toshokann'}
+      {label:'Toshokann ↗', url:'https://thewizardnexus.github.io/Toshokann/'},
+      {label:'Repository ↗', url:'https://github.com/TheWizardNexus/Toshokann'}
     ],
     vanillatest:[
       {label:'Live site ↗', url:'https://riaevangelist.github.io/vanilla-test/'},
@@ -342,7 +476,10 @@
     ax:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/AX'}],
     github:[{label:'TWiN projects ↗', url:'https://github.com/TheWizardNexus'}],
     precrisis:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/PreCrisis'}],
-    warrior:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Warrior-Spirit-Companion'}],
+    warrior:[
+      {label:'Warrior Spirit Project ↗', url:'https://warriorspirittexas.org/'},
+      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Warrior-Spirit-Companion'}
+    ],
     boss:[
       {label:'Live site ↗', url:'https://riaevangelist.github.io/boss-libraries/'},
       {label:'Repository ↗', url:'https://github.com/RIAEvangelist/boss-libraries'}
@@ -355,6 +492,9 @@
     redress:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Redress'}],
     sentinel:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Sentinel'}],
     sde:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/SDE'}],
+    zsf:[
+      {label:'Zen Sentry Foundation ↗', url:'https://thewizardnexus.github.io/Zen-Sentry-Foundation/'}
+    ],
     openCommunity:[{label:'TWiN public repositories ↗', url:'https://github.com/orgs/TheWizardNexus/repositories?q=visibility%3Apublic'}]
   };
 
@@ -444,7 +584,7 @@
     R('precrisis','cosmicComforts','current','provides the blueprint’s governed debrief and measures'),
     R('precrisis','deaReadiness','planned','is limited to navigation, measurement, and escalation'),
     R('warrior','support','current','inherits human-support and crisis-resource routes'),
-    R('warrior','veterans','current','provides the veteran-oriented wellness experience'),
+    R('warrior','veterans','current','provides the Veteran-oriented wellness experience'),
     R('boss','entrepreneurs','current','provides reviewed business guidance'),
     R('boss','chambers','current','supports chamber education and referral programs'),
     R('boss','libraries','planned','can provide local knowledge and referrals'),
@@ -466,20 +606,20 @@
     R('goodJuju','redress','lineage','is the origin of the legal workbench'),
     R('goodJuju','sentinel','lineage','is the origin of the investigative platform'),
     R('redress','sentinel','planned','forms a proposed record-to-investigation continuum'),
-    R('zsf','veteranProgram','current','owns the funded veteran early-support program'),
-    R('zsf','veteranServices','current','organizes veteran navigation and support'),
+    R('zsf','veteranProgram','current','owns the funded Veteran early-support program'),
+    R('zsf','veteranServices','current','organizes Veteran navigation and support'),
     R('zsf','mhSupport','current','organizes peer support, referral, and escalation'),
     R('zsf','deaReadiness','planned','supports counsel readiness without authority'),
-    R('zsf','veterans','current','serves veterans and military families'),
+    R('zsf','veterans','current','serves Veterans and military families'),
     R('veteranProgram','veteranServices','current','funds a bounded navigation track'),
     R('veteranProgram','mhSupport','current','funds early human support and resilience'),
     R('veteranProgram','precrisis','planned','evaluates reflection support not funded by the award'),
-    R('veteranProgram','veterans','current','serves the named veteran audience'),
+    R('veteranProgram','veterans','current','serves the named Veteran audience'),
     R('veteranServices','veterans','current','provides navigation and continuity of care'),
     R('mhSupport','lives','planned','supports early connection and crisis routing'),
     R('mhSupport','veterans','planned','supports peer connection and follow-up'),
     R('hrvcc','boss','current','is the confirmed BOSS pilot partner'),
-    R('hrvcc','entrepreneurs','current','connects veteran entrepreneurs to resources'),
+    R('hrvcc','entrepreneurs','current','connects Veteran entrepreneurs to resources'),
     R('hrvcc','chambers','current','anchors the current chamber pathway'),
     R('wizardsEgress','survivorSafety','planned','targets safe housing, privacy, and escalation'),
     R('wizardsEgress','childProtection','planned','includes children and trafficking survivors'),
@@ -527,7 +667,7 @@
     R('goldenDome','precrisis','planned','aligns non-diagnostic readiness concepts'),
     R('houstonFoundation','zsf','planned','positions ZSF for a local foundation pursuit'),
     R('houstonFoundation','boss','planned','considers BOSS as bounded vendor tool'),
-    R('localGrants','zsf','planned','screens nonprofit veteran and community opportunities'),
+    R('localGrants','zsf','planned','screens nonprofit Veteran and community opportunities'),
     R('localGrants','cities','planned','opens city, county, state, and Texas paths'),
     R('bossFunding','boss','planned','screens workforce, training, and education routes'),
     R('ramp','redress','planned','positions the legal workbench as specialist module'),
@@ -537,8 +677,19 @@
   ];
 
   const nodeById = new Map(nodes.map(node => [node.id, node]));
-  const groupById = new Map(groups.map(group => [group.id, group]));
   const inventory = root.querySelector('#landscape-inventory');
+  const sectionDirectory = root.querySelector('#section-directory');
+  const sectionJump = root.querySelector('.section-jump');
+  const mapSearch = root.querySelector('#map-search');
+  const filterButtons = [...root.querySelectorAll('.filter-button')];
+  const mapResults = root.querySelector('#map-results');
+  const mapWorkspace = root.querySelector('.map-workspace');
+  const inventoryTitle = root.querySelector('#inventory-title');
+  const clearSectionFocusButton = root.querySelector('#clear-section-focus');
+  const selectionPanel = root.querySelector('#relationship-panel');
+  const relationshipToggle = root.querySelector('#relationship-toggle');
+  const panelToggleLabel = relationshipToggle.querySelector('.panel-toggle-label');
+  const showDetailsButton = root.querySelector('#show-details');
   const selectionName = root.querySelector('#selection-name');
   const selectionStatus = root.querySelector('#selection-status');
   const selectionLayer = root.querySelector('#selection-layer');
@@ -550,7 +701,10 @@
   const outgoingRelations = root.querySelector('#outgoing-relations');
   const incomingCount = root.querySelector('#incoming-count');
   const outgoingCount = root.querySelector('#outgoing-count');
-  let selectedId = 'wizard';
+  const requestedPoint = new URLSearchParams(window.location.search).get('point');
+  let selectedId = nodeById.has(requestedPoint) ? requestedPoint : 'wizard';
+  let activeFilter = 'all';
+  let focusedGroupId = null;
 
   const missingGroupNodes = groups.flatMap(group => group.ids.filter(id => !nodeById.has(id)));
   const missingRelationNodes = relations.flatMap(relation => [relation.from, relation.to]).filter(id => !nodeById.has(id));
@@ -558,31 +712,48 @@
     throw new Error('Astrolabe references missing nodes: ' + [...new Set([...missingGroupNodes, ...missingRelationNodes])].join(', '));
   }
 
-  function stateClass(status) {
-    if (/Awarded|Approved|Operational|Verified|Current|Submitted|Blueprint/i.test(status)) return 'state-active';
-    if (/Development|Experimental|Pursuing|Preparation|Screening|Planning|Watchlist|New lead/i.test(status)) return 'state-progress';
-    return 'state-boundary';
+  function statusBucket(status) {
+    if (/Awarded|Approved/i.test(status)) return 'awarded';
+    if (/Submitted/i.test(status)) return 'submitted';
+    if (/Operational|Verified|Foundational|^Current$|Current audience/i.test(status)) return 'current';
+    if (/Development|Experimental|Blueprint/i.test(status)) return 'development';
+    return 'planned';
   }
 
-  function makeRelationButton(relation, targetId, hidden) {
+  function stateClass(status) {
+    return 'state-' + statusBucket(status);
+  }
+
+  function makeRelationButton(relation, targetId) {
     const target = nodeById.get(targetId);
     const button = document.createElement('button');
     button.type = 'button';
-    button.className = 'btn btn-ghost relation-button type-' + relation.type + (hidden ? ' is-hidden relation-extra' : '');
+    button.className = 'btn btn-ghost relation-button type-' + relation.type;
     button.dataset.nodeId = targetId;
     button.dataset.tooltip = relation.label;
     button.setAttribute('aria-label', 'Select ' + target.name + '. Relationship: ' + relation.label + '.');
     const name = document.createElement('span');
     name.className = 'relation-name';
     name.textContent = target.name;
-    button.append(name);
-    button.addEventListener('mousedown', event => event.preventDefault());
+    const label = document.createElement('span');
+    label.className = 'relation-label';
+    label.textContent = relation.label;
+    button.append(name, label);
     button.addEventListener('click', () => selectNode(targetId));
     return button;
   }
 
   function fillRelations(container, items, direction) {
     container.replaceChildren();
+    const isScrollable = items.length > 4;
+    container.classList.toggle('is-scrollable', isScrollable);
+    if (isScrollable) {
+      container.tabIndex = 0;
+      container.setAttribute('aria-label', direction === 'incoming' ? 'All mapped supporting relationships' : 'All mapped enabled relationships');
+    } else {
+      container.removeAttribute('tabindex');
+      container.removeAttribute('aria-label');
+    }
     if (!items.length) {
       const empty = document.createElement('p');
       empty.className = 'no-relations';
@@ -590,26 +761,10 @@
       container.append(empty);
       return;
     }
-    const limit = window.matchMedia('(max-width: 520px)').matches ? 2 : 6;
-    items.forEach((relation, index) => {
+    items.forEach(relation => {
       const targetId = direction === 'incoming' ? relation.from : relation.to;
-      container.append(makeRelationButton(relation, targetId, index >= limit));
+      container.append(makeRelationButton(relation, targetId));
     });
-    if (items.length > limit) {
-      const toggle = document.createElement('button');
-      toggle.type = 'button';
-      toggle.className = 'btn btn-ghost relation-toggle';
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.textContent = 'Show ' + (items.length - limit) + ' more';
-      toggle.addEventListener('mousedown', event => event.preventDefault());
-      toggle.addEventListener('click', () => {
-        const expanded = toggle.getAttribute('aria-expanded') === 'true';
-        container.querySelectorAll('.relation-extra').forEach(button => button.classList.toggle('is-hidden', expanded));
-        toggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        toggle.textContent = expanded ? 'Show ' + (items.length - limit) + ' more' : 'Show fewer';
-      });
-      container.append(toggle);
-    }
   }
 
   function renderProjectLinks(nodeId) {
@@ -660,7 +815,7 @@
 
   function updateSelection() {
     const node = nodeById.get(selectedId);
-    const group = groupById.get(node.group);
+    const group = groups.find(candidate => candidate.ids.includes(node.id));
     const incoming = relations.filter(relation => relation.to === selectedId);
     const outgoing = relations.filter(relation => relation.from === selectedId);
     selectionName.textContent = node.name;
@@ -680,46 +835,101 @@
     root.querySelectorAll('.node-button').forEach(button => button.setAttribute('aria-pressed', button.dataset.nodeId === selectedId ? 'true' : 'false'));
   }
 
+  function syncPanelControls() {
+    const mobile = window.matchMedia('(max-width: 900px)').matches;
+    if (mobile) {
+      const open = selectionPanel.classList.contains('is-open');
+      relationshipToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panelToggleLabel.textContent = open ? 'Close' : 'Open';
+      showDetailsButton.hidden = true;
+      return;
+    }
+    const hidden = mapWorkspace.classList.contains('is-details-hidden');
+    relationshipToggle.setAttribute('aria-expanded', hidden ? 'false' : 'true');
+    panelToggleLabel.textContent = 'Hide details';
+    showDetailsButton.hidden = !hidden;
+    showDetailsButton.setAttribute('aria-expanded', hidden ? 'false' : 'true');
+  }
+
   function selectNode(nodeId) {
     if (!nodeById.has(nodeId)) return;
     selectedId = nodeId;
     updateSelection();
+    const url = new URL(window.location.href);
+    url.searchParams.set('point', nodeId);
+    window.history.replaceState({}, '', url);
+    if (window.matchMedia('(max-width: 900px)').matches) {
+      selectionPanel.classList.add('is-open');
+    } else if (mapWorkspace.classList.contains('is-details-hidden')) {
+      mapWorkspace.classList.remove('is-details-hidden');
+    }
+    syncPanelControls();
   }
 
-  groups.forEach((group, index) => {
+  groups.forEach(group => {
+    const directoryLink = document.createElement('a');
+    directoryLink.href = '#section-' + group.id;
+    directoryLink.textContent = group.name;
+    directoryLink.dataset.sectionId = group.id;
+    directoryLink.addEventListener('click', event => {
+      event.preventDefault();
+      focusedGroupId = group.id;
+      inventoryTitle.textContent = group.name;
+      clearSectionFocusButton.hidden = false;
+      sectionDirectory.querySelectorAll('a').forEach(link => {
+        const active = link.dataset.sectionId === group.id;
+        link.classList.toggle('is-active', active);
+        if (active) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+      applyFilters();
+      const url = new URL(window.location.href);
+      url.hash = 'section-' + group.id;
+      window.history.replaceState({}, '', url);
+      root.querySelector('.inventory-heading').scrollIntoView({
+        block: 'start',
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+      });
+    });
+    sectionDirectory.append(directoryLink);
     const section = document.createElement('section');
     section.className = 'inventory-layer';
+    section.id = 'section-' + group.id;
     section.dataset.accent = group.accent;
-    section.setAttribute('aria-labelledby', 'ring-' + group.id);
+    section.setAttribute('aria-labelledby', 'section-title-' + group.id);
     const heading = document.createElement('header');
     heading.className = 'layer-heading';
-    const layerIndex = document.createElement('span');
-    layerIndex.className = 'layer-index';
-    layerIndex.textContent = 'RING ' + String(index + 1).padStart(2, '0') + ' · ' + group.ids.length + ' POINTS';
     const title = document.createElement('h3');
-    title.id = 'ring-' + group.id;
+    title.id = 'section-title-' + group.id;
     title.textContent = group.name;
     const description = document.createElement('p');
     description.textContent = group.description;
-    heading.append(layerIndex, title, description);
+    heading.append(title, description);
     const grid = document.createElement('div');
     grid.className = 'node-grid';
-    grid.setAttribute('role', 'list');
     group.ids.forEach(id => {
       const node = nodeById.get(id);
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'btn viz-tile node-button';
       button.dataset.nodeId = node.id;
-      button.setAttribute('role', 'listitem');
+      button.dataset.statusBucket = statusBucket(node.status);
+      button.dataset.nameText = node.name.toLowerCase();
+      button.dataset.relatedText = [node.status, node.role, node.summary, group.name].join(' ').toLowerCase();
       button.setAttribute('aria-pressed', node.id === selectedId ? 'true' : 'false');
       button.setAttribute('aria-label', 'Select ' + node.name + '. Status: ' + node.status + '. ' + node.role + '.');
       button.dataset.tooltip = node.status + ' · ' + node.role;
       const name = document.createElement('span');
       name.className = 'node-name';
       name.textContent = node.name;
-      button.append(name);
-      button.addEventListener('mousedown', event => event.preventDefault());
+      const status = document.createElement('span');
+      status.className = 'node-status';
+      status.textContent = node.status;
+      const searchMatchLabel = document.createElement('span');
+      searchMatchLabel.className = 'search-match-label';
+      searchMatchLabel.setAttribute('aria-hidden', 'true');
+      searchMatchLabel.hidden = true;
+      button.append(name, status, searchMatchLabel);
       button.addEventListener('click', () => selectNode(node.id));
       grid.append(button);
     });
@@ -730,6 +940,132 @@
   root.querySelector('#landscape-node-count').textContent = String(nodes.length);
   root.querySelector('#landscape-edge-count').textContent = String(relations.length);
   root.querySelector('#landscape-layer-count').textContent = String(groups.length);
+
+  function applyFilters() {
+    const query = mapSearch.value.trim().toLowerCase();
+    let visibleCount = 0;
+    let nameMatchCount = 0;
+    let relatedMatchCount = 0;
+    let matchingItemCount = 0;
+    root.querySelectorAll('.inventory-layer').forEach(section => {
+      const groupId = section.id.replace('section-', '');
+      const sectionInFocus = !focusedGroupId || groupId === focusedGroupId;
+      let sectionMatchCount = 0;
+      let sectionVisibleCount = 0;
+      let sectionHasNameMatch = false;
+      section.querySelectorAll('.node-button').forEach(button => {
+        const statusMatch = activeFilter === 'all' || button.dataset.statusBucket === activeFilter;
+        const directNameMatch = Boolean(query) && button.dataset.nameText.includes(query);
+        const relatedSearchMatch = Boolean(query) && button.dataset.relatedText.includes(query);
+        const searchMatch = !query || directNameMatch || relatedSearchMatch;
+        const matches = statusMatch && searchMatch;
+        const visible = matches && sectionInFocus;
+        button.hidden = !visible;
+        if (matches) {
+          sectionMatchCount += 1;
+          matchingItemCount += 1;
+        }
+        const matchLabel = button.querySelector('.search-match-label');
+        if (visible && query) {
+          const matchType = directNameMatch ? 'name' : 'related';
+          button.dataset.searchMatch = matchType;
+          button.style.order = directNameMatch ? '0' : '1';
+          matchLabel.textContent = directNameMatch ? 'Name match' : 'Related match';
+          matchLabel.hidden = false;
+          if (directNameMatch) {
+            nameMatchCount += 1;
+            sectionHasNameMatch = true;
+          } else {
+            relatedMatchCount += 1;
+          }
+        } else {
+          delete button.dataset.searchMatch;
+          button.style.removeProperty('order');
+          matchLabel.hidden = true;
+        }
+        if (visible) {
+          sectionVisibleCount += 1;
+          visibleCount += 1;
+        }
+      });
+      const grid = section.querySelector('.node-grid');
+      const isScrollable = sectionVisibleCount > 10;
+      grid.classList.toggle('is-scrollable', isScrollable);
+      if (isScrollable) {
+        grid.tabIndex = 0;
+        grid.setAttribute('role', 'region');
+        grid.setAttribute('aria-label', 'Scrollable items in ' + section.querySelector('h3').textContent);
+      } else {
+        grid.removeAttribute('tabindex');
+        grid.removeAttribute('role');
+        grid.removeAttribute('aria-label');
+      }
+      section.hidden = sectionVisibleCount === 0;
+      section.style.order = query && sectionVisibleCount > 0 && !sectionHasNameMatch ? '1' : '0';
+      const directoryLink = sectionDirectory.querySelector('[data-section-id="' + groupId + '"]');
+      directoryLink.hidden = sectionMatchCount === 0;
+    });
+    const focusedGroup = groups.find(group => group.id === focusedGroupId);
+    const focusSuffix = focusedGroup ? ' in ' + focusedGroup.name : '';
+    if (query) {
+      mapResults.textContent = visibleCount + (visibleCount === 1 ? ' match shown' : ' matches shown') + focusSuffix + ' (' + nameMatchCount + ' name, ' + relatedMatchCount + ' related)';
+    } else {
+      mapResults.textContent = visibleCount + (visibleCount === 1 ? ' item shown' : ' items shown') + focusSuffix;
+    }
+    sectionJump.hidden = matchingItemCount === 0;
+  }
+
+  clearSectionFocusButton.addEventListener('click', () => {
+    focusedGroupId = null;
+    inventoryTitle.textContent = 'Explore the complete map';
+    clearSectionFocusButton.hidden = true;
+    sectionDirectory.querySelectorAll('a').forEach(link => {
+      link.classList.remove('is-active');
+      link.removeAttribute('aria-current');
+    });
+    applyFilters();
+    const url = new URL(window.location.href);
+    url.hash = '';
+    window.history.replaceState({}, '', url);
+  });
+
+  mapSearch.addEventListener('input', applyFilters);
+  filterButtons.forEach(button => button.addEventListener('click', () => {
+    activeFilter = button.dataset.filter;
+    filterButtons.forEach(candidate => {
+      const active = candidate === button;
+      candidate.classList.toggle('is-active', active);
+      candidate.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    applyFilters();
+  }));
+
+  relationshipToggle.addEventListener('click', () => {
+    if (window.matchMedia('(max-width: 900px)').matches) {
+      selectionPanel.classList.toggle('is-open');
+      syncPanelControls();
+      return;
+    }
+    mapWorkspace.classList.add('is-details-hidden');
+    syncPanelControls();
+    showDetailsButton.focus();
+  });
+
+  showDetailsButton.addEventListener('click', () => {
+    mapWorkspace.classList.remove('is-details-hidden');
+    syncPanelControls();
+    relationshipToggle.focus();
+  });
+
+  window.addEventListener('resize', syncPanelControls);
+
+  if (window.matchMedia('(max-width: 900px)').matches) {
+    const openFromSharedLink = nodeById.has(requestedPoint);
+    selectionPanel.classList.toggle('is-open', openFromSharedLink);
+  }
+
+  syncPanelControls();
   updateSelection();
+  applyFilters();
 })();
 </script>
