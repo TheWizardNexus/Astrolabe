@@ -885,7 +885,17 @@ svg.lucide {
   color: var(--destructive);
 }
 
-html>body{padding:0}</style>
+html>body{padding:0}/* Public page directory; scoped to the footer sitemap. */
+footer:has(.site-map-navigation) { flex-wrap: wrap; }
+footer .site-map-navigation { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1.5rem 2rem; grid-column: 1 / -1; flex: 0 0 100%; width: 100%; box-sizing: border-box; margin: 1.5rem 0 0; padding: 1.5rem 0 0; border-top: 1px solid currentColor; text-align: left; }
+footer .site-map-navigation .site-map-group { display: block; min-width: 0; padding: 0; margin: 0; background: none; border: 0; }
+footer .site-map-navigation h2 { margin: 0 0 .75rem; font-family: inherit; font-size: 1.05rem; font-weight: 700; line-height: 1.4; letter-spacing: normal; text-transform: none; color: inherit; }
+footer .site-map-navigation ul { display: grid; gap: .25rem; list-style: none; padding: 0; margin: 0; }
+footer .site-map-navigation li { display: block; padding: 0; margin: 0; }
+footer .site-map-navigation a { display: inline-block; padding: .4rem 0; margin: 0; font-family: inherit; font-size: .95rem; font-weight: 400; line-height: 1.5; letter-spacing: normal; text-transform: none; color: inherit; text-decoration: none; }
+footer .site-map-navigation a:hover { text-decoration: underline; text-underline-offset: .2em; }
+footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+</style>
 <style>
   #astrolabe {
     position: relative; width: min(100%, 1440px); margin-inline: auto; padding-inline: clamp(.25rem,1vw,1rem); color: var(--foreground);
@@ -1212,7 +1222,12 @@ html>body{padding:0}</style>
     <p><strong>Public-safety boundary:</strong> Astrolabe supports lawful evidence, accountable investigators, due process, human judgment, and survivor safety. It does not automate accusations, punishment, targeting, or vigilante action.</p>
     <p>Map structure, public links, and current public-site evidence refreshed August 31, 2026. Other operational claims retain their August 13, 2026 evidence boundary unless a newer public update is identified.</p>
     <p><a href="https://thewizardnexus.github.io/TheWizardNexus.com/">TWiN Home</a> · <a href="https://thewizardnexus.github.io/TheWizardNexus.com/contact.html">Contact TWiN</a></p>
-  </footer>
+
+<nav class="site-map-navigation" aria-label="Site map">
+<div class="site-map-group"><h2>Explore</h2><ul><li><a href="index.html">Overview</a></li><li><a href="map.html">Interactive map</a></li></ul></div>
+<div class="site-map-group"><h2>Site resources</h2><ul><li><a href="sitemap.xml">XML sitemap</a></li><li><a href="https://thewizardnexus.com/">The Wizard Nexus ↗</a></li><li><a href="https://thewizardnexus.com/contact.html">Contact TWiN ↗</a></li></ul></div>
+</nav>
+</footer>
 </section>
 
 

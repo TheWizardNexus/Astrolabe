@@ -7,6 +7,8 @@ on:
     paths:
       - index.html
       - map.html
+      - robots.txt
+      - sitemap.xml
       - assets/**
       - src/astrolabe.fragment.html
       - scripts/sync-fragment.mjs
@@ -58,7 +60,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p _site/assets
-          cp index.html map.html .nojekyll _site/
+          cp index.html map.html .nojekyll robots.txt sitemap.xml _site/
           cp assets/astrolabe-readme-header.png assets/astrolabe-home-hero.png assets/astrolabe-mark.svg _site/assets/
 
       - name: Upload Pages artifact
