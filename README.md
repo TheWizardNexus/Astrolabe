@@ -15,14 +15,14 @@
 [![GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-339cff)](https://thewizardnexus.github.io/Astrolabe/)
 [![Plain HTML, CSS, and JavaScript](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20JavaScript-5dc977)](src/astrolabe.fragment.html)
 
-Astrolabe makes the relationships across TWiN understandable and navigable. The homepage is the primary map: visitors can search, filter, move by section, and inspect the evidence and relationships behind each mapped item. The original full-map presentation remains available separately for comparison while the improved experience is evaluated.
+Astrolabe makes the relationships across TWiN understandable and navigable in plain English. The homepage is the primary guided map: visitors can start with curated one-click journeys, search or filter by maturity, jump by ecosystem area, explore an interactive visual **Astrolabe Orbit Lens**, focus down to just one item’s connected neighborhood, retrace their steps with a breadcrumb trail, and inspect the evidence and live public links behind every mapped item. The original full-map presentation remains available separately in [`map.html`](map.html) for comparison.
 
 Color carries meaning:
 
-- every map section has a stable ecosystem color;
-- connected points brighten when a selection is made;
-- green marks current relationships, purple marks origin or foundation, orange marks awarded or submitted funding, and blue marks planned or target relationships;
-- the colored left or right edge on a connected point shows whether it feeds the selection or flows from it.
+- every map area has a stable ecosystem color and icon;
+- connected points brighten when a selection is made, while unrelated tiles gently step back;
+- green marks active connections, purple marks roots or foundations, orange marks awarded or submitted funding, and blue marks planned pathways;
+- the colored left or right edge on a connected point shows whether it supports the selection or flows from it.
 
 ## Repository map
 
@@ -43,4 +43,4 @@ Color carries meaning:
 - Behavioral-health capabilities are non-diagnostic and human-supported.
 - Public-safety capabilities support lawful evidence, due process, accountable investigators, and survivor safety—not automated guilt, punishment, targeting, or vigilante action.
 
-Map structure, public links, and current public-site evidence refreshed August 31, 2026. Other operational claims retain their August 13, 2026 evidence boundary unless a newer public update is identified.
+Map structure, new TWiN & Roshi ecosystem systems, public links, and current public-site evidence refreshed December 16, 2026 (89 mapped items across 8 ecosystem areas and 214 relationships). Earlier operational and funding baselines remain dated in each item’s evidence note.
