@@ -13,7 +13,7 @@ try {
 } catch {}
 </script>
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://www.googletagmanager.com; style-src 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self' data:; connect-src https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Astrolabe | Explore the TWiN Ecosystem</title>
 <meta name="description" content="See how projects, programs, and ideas connect across The Wizard Nexus in an interactive map of their roles, relationships, and stages of development.">
 <link rel="canonical" href="https://thewizardnexus.github.io/Astrolabe/">
@@ -1151,6 +1151,18 @@ footer .site-map-navigation a:hover { color: var(--foreground); }
   #astrolabe * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YB4K243ZJR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YB4K243ZJR', {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    page_location: window.location.origin + window.location.pathname
+  });
+</script>
 </head>
 <body>
 <a class="skip-link visually-hidden" href="#landscape-inventory">Skip to ecosystem map</a>
