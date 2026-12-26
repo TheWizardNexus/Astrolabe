@@ -42,7 +42,10 @@
       </div>
     </header>
     <div class="astrolabe-hero">
-      <img src="assets/astrolabe-home-hero.png" width="1374" height="505" alt="A brass astrolabe and a field of connected stars beneath the words Astrolabe: Navigate the TWiN ecosystem.">
+      <picture>
+        <source srcset="assets/astrolabe-home-hero.webp" type="image/webp">
+        <img src="assets/astrolabe-home-hero.png" width="1374" height="505" fetchpriority="high" decoding="async" alt="A brass astrolabe and a field of connected stars beneath the words Astrolabe: Navigate the TWiN ecosystem.">
+      </picture>
     </div>
   </div>
 
@@ -66,7 +69,7 @@
   </section>
 
   <section class="map-tools" aria-labelledby="map-tools-title">
-    <div class="search-field">
+    <search class="search-field">
       <div class="search-label-row">
         <label id="map-tools-title" for="map-search">Search anything on the map</label>
         <span class="kbd-hint" aria-hidden="true">Press /</span>
@@ -76,7 +79,7 @@
         <input id="map-search" type="search" placeholder="Try “PreCrisis”, “KEMPO”, “Veterans”, “Bridge”, or “MCP”…" autocomplete="off">
         <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>✕</button>
       </div>
-    </div>
+    </search>
     <div class="status-filters" role="group" aria-label="Filter by maturity">
       <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">All</button>
       <button type="button" class="filter-button" data-filter="current" aria-pressed="false">Live / Current</button>
@@ -111,7 +114,7 @@
     <div id="section-directory" class="section-directory"></div>
   </nav>
 
-  <main class="map-workspace">
+  <main id="main-content" class="map-workspace" tabindex="-1">
     <div class="inventory-column">
       <div class="inventory-heading">
         <div>
@@ -385,6 +388,9 @@
   border-radius: var(--radius-2xl);
   background: #07111d;
   box-shadow: var(--shadow-sm);
+}
+#astrolabe .astrolabe-hero picture {
+  display: contents;
 }
 #astrolabe .astrolabe-hero img {
   display: block;
@@ -1175,7 +1181,10 @@
 /* Responsive Layouts */
 @media (max-width: 1020px) {
   #astrolabe .hero-shell { grid-template-columns: 1fr; }
-  #astrolabe .astrolabe-hero img { max-height: 14rem; }
+  #astrolabe .astrolabe-hero picture {
+  display: contents;
+}
+#astrolabe .astrolabe-hero img { max-height: 14rem; }
   #astrolabe .map-tools { grid-template-columns: 1fr; align-items: start; }
   #astrolabe .tools-right { justify-content: space-between; width: 100%; }
 }

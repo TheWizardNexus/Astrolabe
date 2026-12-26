@@ -46,6 +46,8 @@ jobs:
           test -s map.html
           test -s assets/astrolabe-readme-header.png
           test -s assets/astrolabe-home-hero.png
+          test -s assets/astrolabe-home-hero.webp
+          test -s assets/astrolabe-og.jpg
           test -s assets/astrolabe-mark.svg
           grep -q '<title>Astrolabe | Explore the TWiN Ecosystem</title>' index.html
           grep -q 'The Wizard Nexus' index.html
@@ -61,7 +63,7 @@ jobs:
           set -euo pipefail
           mkdir -p _site/assets
           cp index.html map.html .nojekyll robots.txt sitemap.xml _site/
-          cp assets/astrolabe-readme-header.png assets/astrolabe-home-hero.png assets/astrolabe-mark.svg _site/assets/
+          cp assets/astrolabe-readme-header.png assets/astrolabe-home-hero.png assets/astrolabe-home-hero.webp assets/astrolabe-og.jpg assets/astrolabe-mark.svg _site/assets/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
