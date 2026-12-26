@@ -54,8 +54,9 @@ jobs:
           grep -q 'selection-panel' index.html
           grep -q 'map-search' index.html
           grep -q 'TWiN Home' index.html
-          grep -q 'Contact' index.html
+          grep -q 'Roshi' index.html
           node scripts/sync-fragment.mjs --check
+          node --test tests/site.test.mjs
 
       - name: Assemble allowlisted site
         shell: bash

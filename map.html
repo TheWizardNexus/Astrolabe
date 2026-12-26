@@ -975,8 +975,8 @@ footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; o
     </a>
     <div class="site-links">
       <a href="#landscape-inventory">Explore the map</a>
-      <a href="https://github.com/TheWizardNexus/Astrolabe" target="_blank" rel="noreferrer">Source</a>
-      <a href="https://github.com/TheWizardNexus" target="_blank" rel="noreferrer">TWiN projects</a>
+      <a href="index.html">Guided map</a>
+      <a href="https://roshi.thewizardnexus.com/">Roshi Suite</a>
     </div>
   </nav>
   <header class="landscape-header">
@@ -1050,7 +1050,7 @@ footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; o
 
 <nav class="site-map-navigation" aria-label="Site map">
 <div class="site-map-group"><h2>Explore</h2><ul><li><a href="index.html">Overview</a></li><li><a href="map.html">Interactive map</a></li></ul></div>
-<div class="site-map-group"><h2>Site resources</h2><ul><li><a href="sitemap.xml">XML sitemap</a></li><li><a href="https://thewizardnexus.com/">The Wizard Nexus ↗</a></li><li><a href="https://thewizardnexus.com/contact.html">Contact TWiN ↗</a></li></ul></div>
+<div class="site-map-group"><h2>Site resources</h2><ul><li><a href="sitemap.xml">XML sitemap</a></li><li><a href="https://thewizardnexus.com/">The Wizard Nexus ↗</a></li><li><a href="https://roshi.thewizardnexus.com/">Roshi Private AI Suite ↗</a></li></ul></div>
 </nav>
 </footer>
 </section>
@@ -1284,55 +1284,50 @@ footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; o
   const projectLinks = {
     wizard:[
       {label:'TWiN website ↗', url:'https://thewizardnexus.com/'},
-      {label:'GitHub organization ↗', url:'https://github.com/TheWizardNexus'},
+      {label:'Roshi Private AI Suite ↗', url:'https://roshi.thewizardnexus.com/'},
       {label:'Astrolabe live site ↗', url:'https://astrolabe.thewizardnexus.com/'}
     ],
     compass:[
-      {label:'Live site ↗', url:'https://twin-compass.thewizardnexus.com/'},
-      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/TWiN-Compass'}
+      {label:'Live site ↗', url:'https://twin-compass.thewizardnexus.com/'}
     ],
     spellwire:[
-      {label:'Live site ↗', url:'https://spellwire.thewizardnexus.com/'},
-      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/SpellWire'}
+      {label:'Live site ↗', url:'https://spellwire.thewizardnexus.com/'}
     ],
     arcane:[
-      {label:'Live site ↗', url:'https://thewizardnexus.github.io/ARCANE-OS/'},
-      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/ARCANE-OS'}
+      {label:'Live site ↗', url:'https://thewizardnexus.com/arcane-os.html'}
     ],
-    arcaneSdk:[{label:'Repository ↗', url:'https://github.com/TheWizardNexus/arcane-os-sdk'}],
+    arcaneSdk:[{label:'SDK Docs ↗', url:'https://thewizardnexus.com/arcane-os-sdk.html'}],
     dbopfs:[
-      {label:'Live site ↗', url:'https://dbopfs.thewizardnexus.com/'},
-      {label:'Repository ↗', url:'https://github.com/TheWizardNexus/DBOPFS'}
+      {label:'Live site ↗', url:'https://dbopfs.thewizardnexus.com/'}
     ],
     dbopfsStudio:[
-      {label:'Live site ↗', url:'https://dbopfs-studio.thewizardnexus.com/'},
-      {label:'Repository ↗', url:'https://github.com/TheWizardNexus/DBOPFS-Studio'}
+      {label:'Live site ↗', url:'https://dbopfs-studio.thewizardnexus.com/'}
     ],
     toshokann:[
-      {label:'Live site ↗', url:'https://toshokann.thewizardnexus.com/'},
-      {label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Toshokann'}
+      {label:'Live site ↗', url:'https://toshokann.thewizardnexus.com/'}
     ],
     vanillatest:[
-      {label:'Live site ↗', url:'https://riaevangelist.github.io/vanilla-test/'},
-      {label:'Repository ↗', url:'https://github.com/RIAEvangelist/vanilla-test'}
+      {label:'Public Code Directory ↗', url:'https://thewizardnexus.com/code.html'}
     ],
-    ax:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/AX'}],
-    github:[{label:'TWiN projects ↗', url:'https://github.com/TheWizardNexus'}],
-    precrisis:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/PreCrisis'}],
-    warrior:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Warrior-Spirit-Companion'}],
+    ax:[{label:'Live site ↗', url:'https://ax.thewizardnexus.com/'}],
+    github:[{label:'Public Code Directory ↗', url:'https://thewizardnexus.com/code.html'}],
+    precrisis:[{label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'}],
+    warrior:[{label:'Warrior Spirit Companion ↗', url:'https://warrior-spirit-companion.precrisis.ai/'}],
     boss:[
-      {label:'Live site ↗', url:'https://bosslibraries.com/'},
-      {label:'Repository ↗', url:'https://github.com/RIAEvangelist/boss-libraries'}
+      {label:'Live site ↗', url:'https://bosslibraries.com/'}
     ],
     murica:[
-      {label:'Live site ↗', url:'https://riaevangelist.github.io/murica-llm/'},
-      {label:'Repository ↗', url:'https://github.com/RIAEvangelist/murica-llm'}
+      {label:'TWiN Compass ↗', url:'https://twin-compass.thewizardnexus.com/'},
+      {label:'Public Code Directory ↗', url:'https://thewizardnexus.com/code.html'}
     ],
-    scamurai:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Scamurai'}],
-    redress:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Redress'}],
-    sentinel:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/Sentinel'}],
-    sde:[{label:'Private repository ↗', url:'https://github.com/TheWizardNexus/SDE'}],
-    openCommunity:[{label:'TWiN public repositories ↗', url:'https://github.com/orgs/TheWizardNexus/repositories?q=visibility%3Apublic'}]
+    scamurai:[{label:'Explore Scamurai ↗', url:'https://scamurai.thewizardnexus.com/'}],
+    redress:[{label:'Explore Redress ↗', url:'https://redress.thewizardnexus.com/'}],
+    sentinel:[{label:'Explore Sentinel ↗', url:'https://sentinel.thewizardnexus.com/'}],
+    sde:[{label:'Explore SDE ↗', url:'https://sde.thewizardnexus.com/'}],
+    openCommunity:[
+      {label:'TWiN Public Code ↗', url:'https://thewizardnexus.com/code.html'},
+      {label:'Roshi Private AI Suite ↗', url:'https://roshi.thewizardnexus.com/'}
+    ]
   };
 
   const relations = [
