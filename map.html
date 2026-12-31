@@ -1184,9 +1184,9 @@ footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; o
 
   const groups = [
     {id:'foundations', name:'Purpose & governance', accent:'foundations', description:'Why the ecosystem exists and how people, AI, and decisions remain accountable.', ids:['wizard','lifefirst','compass','kempo','spellwire']},
-    {id:'platform', name:'Shared platform & evidence', accent:'platform', description:'Runtime, packaging, data, knowledge, quality, distribution, source, and planning systems.', ids:['arcane','arcaneCore','packaging','arcaneSdk','dbopfs','dbopfsStudio','toshokann','vanillatest','ax','github','monday']},
+    {id:'platform', name:'Shared platform & evidence', accent:'platform', description:'Runtime, packaging, data, knowledge, quality, distribution, source, and planning systems.', ids:['arcane','arcaneCore','packaging','arcaneSdk','dbopfs','dbopfsStudio','precrisisOnion','toshokann','vanillatest','ax','github','monday']},
     {id:'models', name:'Local model families', accent:'models', description:'Purpose-built local aliases and a visible example built on a TWiN model.', ids:['precrisisModels','bossModels','murica']},
-    {id:'products', name:'Products & workspaces', accent:'products', description:'User-facing applications for health, knowledge, safety, law, investigation, and decisions.', ids:['precrisis','warrior','boss','scamurai','redress','sentinel','sde']},
+    {id:'products', name:'Products & workspaces', accent:'products', description:'User-facing applications for health, knowledge, safety, law, investigation, and decisions.', ids:['precrisis','precrisisWayfinder','psychedelicConcierge','precrisisPastoral','precrisisChristian','precrisisBiblical','precrisisMilitary','precrisisVeteransVa','precrisisSchools','warrior','boss','scamurai','redress','sentinel','sde']},
     {id:'programs', name:'Programs, services & partners', accent:'programs', description:'Human delivery, research, support, nonprofit work, faith pathways, and operating partners.', ids:['zsf','veteranProgram','veteranServices','mhSupport','goodJuju','wizardsEgress','cosmicComforts','churchCampus','faithProgram','deaReadiness','hrvcc','syndg']},
     {id:'audiences', name:'People, institutions & impact', accent:'audiences', description:'The broad horizon—reached through specific, bounded deployments rather than one giant launch.', ids:['lives','veterans','military','specialForces','schools','libraries','entrepreneurs','chambers','legalJustice','cities','publicSafety','fusionCenters','isac','openCommunity','recruitingEthics','scamPrevention','childProtection','survivorSafety']},
     {id:'funding', name:'Funding & market readiness', accent:'funding', description:'Confirmed awards and submissions separated from preparation, screening, and watchlists.', ids:['centerpoint','nsf','nato','googleAdGrant','federalReadiness','prime','nih','afwerx','ussocom','goldenDome','houstonFoundation','localGrants','bossFunding','ramp']},
@@ -1206,6 +1206,7 @@ footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; o
     N('arcaneSdk','platform','Arcane OS SDK','Development','External JavaScript SDK and command-line toolchain for ARCANE applications','Lets applications live in their own repositories while preserving ARCANE runtime, testing, packaging, theme, and future native-target boundaries.','Public The Wizard Nexus repository on main; current version is development software.'),
     N('dbopfs','platform','DBOPFS','Verified','Public source-available browser-local application data layer','Uses browser OPFS so tables are directories, records are files, and data stays local unless a person exports it. It gives developers a practical local-first building block.','Released v1.0.0 package, real-Chrome tests, and ARCANE use. Source-available rather than represented as OSI open source.'),
     N('dbopfsStudio','platform','DBOPFS Studio','Development','Browser workspace for exploring and managing DBOPFS data','Turns browser-local application storage into an inspectable workspace for catalogs, records, editing, previews, printing, import, export, and storage review.','Public repository and live GitHub Pages product site; browser-store publication is not claimed.'),
+    N('precrisisOnion','platform','PreCrisis 4-Layer Onion Architecture','Development','Super White-Label cascade: TWiN Core Modelfile → Sealed Verticals → Downstream Orgs → User Personalization','Enforces inside-out safety and vertical alignment across four layers: (1) immutable TWiN Core Modelfile safety & BPSS lens, (2) SHA-256 sealed Vertical Editions + local DBOPFS knowledge packs, (3) cascading downstream organization white-labels via surface-only orgPolicies, and (4) per-user DBOPFS personalization — always displaying Powered by TWiN.','Implemented in PreCrisis AI (OnionPolicyGuard, EditionManifest SHA-256 sealing, EditionKnowledgeStore DBOPFS isolation, and OrgBrand cascade) in active development as of December 31, 2026; Powered by TWiN.'),
     N('toshokann','platform','Toshokann','Verified','Reusable knowledge, archive, retrieval, catalog, and backup foundation','Enables BOSS and generalizes into libraries, fusion centers, ISAC/ISAO communities, private archives, and other governed knowledge systems.','Current v0.2.0 main branch; reusable mechanics were generalized from BOSS and now support BOSS.'),
     N('vanillatest','platform','vanilla-test','Operational','Open-source JavaScript testing and native V8 coverage tooling','Supports dependable software, public learning, community contribution, real-browser testing, release confidence, and responsible visibility.','Released v2.0.0 open-source package used in the ARCANE and DBOPFS testing lineage.'),
     N('ax','platform','AX · Arcane OS App Exchange','Planning','ARCANE application builder, Bazaar, and private application archive','Empowers apps built for or with Arcane Powers, provides the primary Bazaar, and is intended to hold private app archives for government, military, and other restricted use.','Current repository and owner direction; signing, review, licensing, archive, and delivery mechanics still need implementation.'),
@@ -1216,7 +1217,15 @@ footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; o
     N('bossModels','models','BOSS LLM family','Development','Managed local librarian model aliases for BOSS','Five BOSS-owned aliases provide hardware-aware local readiness, separate from the BOSS corpus and Toshokann foundation.','ARCANE declares BOSS-LIBRARIAN:3b, 8b, 12b, 26b, and 120b.'),
     N('murica','models',"’MURICA LLM",'Operational','Public example built on top of a TWiN model','MURICA is a derivative of TWiN Compass—not the other way around. Its harmless parade persona makes the model-building pattern visible.','Runnable public Ollama wrapper and Pages site with twin-compass:26b as the explicit base.'),
 
-    N('precrisis','products','PreCrisis.ai','Development','Earlier-intervention, human-supported behavioral-health workspace','Supports reflection, risk awareness, recovery, readiness, and accountable next steps before crisis. Intended impacts include suicide-risk reduction, PTSD-aware support, veteran services, military and special-operations resilience, and ethical workforce decisions; it is non-diagnostic.','Packaged ARCANE app, public preview, managed models, and current program blueprints. Outcomes require governed evaluation.'),
+    N('precrisis','products','PreCrisis.ai','Development','Earlier-intervention, human-supported behavioral-health workspace & Super White-Label SaaS core','Supports reflection, risk awareness, recovery, readiness, and accountable next steps before crisis while powering seven SHA-256 sealed Super White-Label Vertical Editions and cascading downstream white-labels via the 4-Layer Onion architecture (Powered by TWiN). Strictly non-diagnostic.','Packaged ARCANE app, public preview, managed models, 4-Layer Onion vertical SaaS architecture, and active development as of December 31, 2026.'),
+    N('precrisisWayfinder','products','PreCrisis Wayfinder','Development','Super White-Label Vertical #1: Expanded-States, Psychedelic & Entheogenic Care','Turnkey local-first vertical SaaS edition for calm preparation, somatic grounding, and Tuesday-morning integration across lawful psychedelic, entheogenic, ketamine-assisted, ceremonial, and expanded-states care — pairing a 24-card DBOPFS knowledge pack with non-diagnostic reflection and downstream org white-labeling (Powered by TWiN).','SHA-256 sealed Layer 2 Vertical Edition (wayfinder, 24 DBOPFS knowledge cards, downstream white-labeling enabled, Powered by TWiN) at wayfinder.precrisis.ai in active pre-production development as of December 31, 2026.'),
+    N('psychedelicConcierge','products','Psychedelic Concierge Capstone','Development','Flagship Layer 3 white-label capstone extending PreCrisis Wayfinder','Demonstrates cascading downstream white-labeling over PreCrisis Wayfinder: pairs Psychedelic Concierge brand identity, River-at-Dawn palette, and vetted-practitioner support links with immutable Layer 1 safety, sealed Layer 2 Wayfinder guardrails, and Powered by TWiN attribution.','Layer 3 downstream organization white-label extending sealed Layer 2 edition wayfinder (Powered by TWiN) at psychedelic-concierge.precrisis.ai in active pre-production development as of December 31, 2026.'),
+    N('precrisisPastoral','products','PreCrisis Pastoral Care','Development','Super White-Label Vertical #2: Pastoral Care & Spiritual Direction','Turnkey vertical SaaS edition for congregations, clergy, and hospital or community chaplains — supporting steady reflection around grief, doubt, moral distress, and spiritual care continuity between pastoral visits while enforcing clear non-clinical and safeguarding boundaries (Powered by TWiN).','SHA-256 sealed Layer 2 Vertical Edition (pastoral-care, 14 DBOPFS knowledge cards, downstream white-labeling enabled, Powered by TWiN) at pastoral-care.precrisis.ai in active pre-production development as of December 31, 2026.'),
+    N('precrisisChristian','products','PreCrisis Christian Therapy','Development','Super White-Label Vertical #3: Christian Clinical Counseling & Therapy','Turnkey vertical SaaS edition for licensed Christian behavioral-health practices and faith-integrated outpatient programs — bridging CBT, ACT, DBT, and trauma-informed between-session reflection with authentic Christian faith, without spiritual bypassing or pathologizing belief (Powered by TWiN).','SHA-256 sealed Layer 2 Vertical Edition (christian-therapy, 12 DBOPFS knowledge cards, downstream white-labeling enabled, Powered by TWiN) at christian-therapy.precrisis.ai in active pre-production development as of December 31, 2026.'),
+    N('precrisisBiblical','products','PreCrisis Biblical Therapy','Development','Super White-Label Vertical #4: Scripture-Centered Biblical Counseling & Care','Turnkey vertical SaaS edition for Scripture-centered biblical counseling ministries and soul-care fellowships — providing Scripture-rooted reflection between visits while strictly preserving Layer 1 crisis safety, abuse protection, and respect for medical care (Powered by TWiN).','SHA-256 sealed Layer 2 Vertical Edition (biblical-therapy, 14 DBOPFS knowledge cards, downstream white-labeling enabled, Powered by TWiN) at biblical-therapy.precrisis.ai in active pre-production development as of December 31, 2026.'),
+    N('precrisisMilitary','products','PreCrisis Military','Development','Super White-Label Vertical #5: Active Duty Military Readiness & Behavioral Health','Turnkey vertical SaaS edition for active-duty service members across all uniformed services, activated Guard/Reserve, and unit chaplains — supporting operational resilience, moral-injury reflection, MST/institutional-betrayal support, and DoDI 6490.08 / Brandon Act / OPSEC clarity locally on-device (Powered by TWiN).','SHA-256 sealed Layer 2 Vertical Edition (active-duty-military, 16 DBOPFS knowledge cards, downstream white-labeling enabled, Powered by TWiN) at military.precrisis.ai in active pre-production development as of December 31, 2026.'),
+    N('precrisisVeteransVa','products','PreCrisis Veterans & VA','Development','Super White-Label Vertical #6: Veterans, VA Continuity & Caregiver Support','Turnkey 18+ vertical SaaS edition across the full Veteran ecosystem — Veterans inside or outside VHA care, VA psychologists and Vet Center teams, PCAFC/PGCSS caregivers, and spouses or battle buddies — delivering local-first continuity, Systems-BPS briefs, and post-crisis bridge support (Powered by TWiN).','SHA-256 sealed Layer 2 Vertical Edition (veterans-va, 15 DBOPFS knowledge cards, downstream white-labeling enabled, Powered by TWiN) at veterans-va.precrisis.ai in active pre-production development as of December 31, 2026.'),
+    N('precrisisSchools','products','PreCrisis Schools','Development','Super White-Label Vertical #7: 18+ Educators, Counselors, Parents & Higher-Ed','Turnkey 18+ vertical SaaS edition for K-12 educators, school counselors and psychologists, parents navigating IEP/504 and PCS transitions, and adult college or Student Veteran learners — supporting burnout decompression and crisis-triage clarity with zero student PII stored (Powered by TWiN).','SHA-256 sealed Layer 2 Vertical Edition (schools-education, 15 DBOPFS knowledge cards, downstream white-labeling enabled, Powered by TWiN) at schools.precrisis.ai in active pre-production development as of December 31, 2026.'),
     N('warrior','products','Warrior Spirit Companion','Development','Veteran-oriented whole-person wellness companion','A veteran-facing implementation of PreCrisis modules for reflection, reports, resources, and human crisis handoff.','Packaged v0.1.0 ARCANE app under a separate identity.'),
     N('boss','products','BOSS Libraries','Verified','Business knowledge, education, library, and referral product','Grounds guidance in reviewed resources and offers a practical next action for entrepreneurs, chambers, libraries, schools, and workforce partners.','Packaged v1.1.10 app, verified 500-record corpus, HRVCC pilot evidence, and managed models.'),
     N('scamurai','products','Scamurai','Development','Scam and abuse monitoring, detection, and human-reviewed intervention suite','Explains suspicious-message signals and prepares privacy-safe trusted review without autonomous sending, accusations, or enforcement.','Working v0.1.0 ARCANE application and repository description.'),
@@ -1312,6 +1321,42 @@ footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; o
     ax:[{label:'Live site ↗', url:'https://ax.thewizardnexus.com/'}],
     github:[{label:'Public Code Directory ↗', url:'https://thewizardnexus.com/code.html'}],
     precrisis:[{label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'}],
+    precrisisOnion:[
+      {label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'},
+      {label:'The Wizard Nexus ↗', url:'https://thewizardnexus.com/'}
+    ],
+    precrisisWayfinder:[
+      {label:'PreCrisis Wayfinder ↗', url:'https://wayfinder.precrisis.ai/'},
+      {label:'Psychedelic Concierge Capstone ↗', url:'https://psychedelic-concierge.precrisis.ai/'}
+    ],
+    psychedelicConcierge:[
+      {label:'Psychedelic Concierge Capstone ↗', url:'https://psychedelic-concierge.precrisis.ai/'},
+      {label:'PreCrisis Wayfinder ↗', url:'https://wayfinder.precrisis.ai/'}
+    ],
+    precrisisPastoral:[
+      {label:'PreCrisis Pastoral Care ↗', url:'https://pastoral-care.precrisis.ai/'},
+      {label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'}
+    ],
+    precrisisChristian:[
+      {label:'PreCrisis Christian Therapy ↗', url:'https://christian-therapy.precrisis.ai/'},
+      {label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'}
+    ],
+    precrisisBiblical:[
+      {label:'PreCrisis Biblical Therapy ↗', url:'https://biblical-therapy.precrisis.ai/'},
+      {label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'}
+    ],
+    precrisisMilitary:[
+      {label:'PreCrisis Military ↗', url:'https://military.precrisis.ai/'},
+      {label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'}
+    ],
+    precrisisVeteransVa:[
+      {label:'PreCrisis Veterans & VA ↗', url:'https://veterans-va.precrisis.ai/'},
+      {label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'}
+    ],
+    precrisisSchools:[
+      {label:'PreCrisis Schools ↗', url:'https://schools.precrisis.ai/'},
+      {label:'PreCrisis.ai ↗', url:'https://precrisis.ai/'}
+    ],
     warrior:[{label:'Warrior Spirit Companion ↗', url:'https://warrior-spirit-companion.precrisis.ai/'}],
     boss:[
       {label:'Live site ↗', url:'https://bosslibraries.com/'}
@@ -1401,6 +1446,47 @@ footer .site-map-navigation a:focus-visible { outline: 2px solid currentColor; o
     R('github','openCommunity','current','hosts source, releases, history, and contribution'),
 
     R('precrisis','precrisisModels','current','selects the managed local model family'),
+    R('wizard','precrisisOnion','current','stewards the Powered by TWiN attribution and safety architecture'),
+    R('lifefirst','precrisisOnion','current','anchors immutable Layer 1 human-safety precedence'),
+    R('compass','precrisisOnion','current','supplies Layer 1 trauma-informed and BPSS alignment'),
+    R('arcane','precrisisOnion','current','hosts runtime, packaging, and capability boundaries'),
+    R('dbopfs','precrisisOnion','current','isolates sealed edition_knowledge packs and user personalization locally'),
+    R('precrisisOnion','precrisis','current','enforces the 4-layer Modelfile -> Vertical -> Org -> User cascade'),
+    R('precrisisOnion','precrisisWayfinder','current','seals Layer 2 vertical rules and 24 DBOPFS knowledge cards'),
+    R('precrisisOnion','precrisisPastoral','current','seals Layer 2 vertical rules and 14 DBOPFS knowledge cards'),
+    R('precrisisOnion','precrisisChristian','current','seals Layer 2 vertical rules and 12 DBOPFS knowledge cards'),
+    R('precrisisOnion','precrisisBiblical','current','seals Layer 2 vertical rules and 14 DBOPFS knowledge cards'),
+    R('precrisisOnion','precrisisMilitary','current','seals Layer 2 vertical rules and 16 DBOPFS knowledge cards'),
+    R('precrisisOnion','precrisisVeteransVa','current','seals Layer 2 vertical rules and 15 DBOPFS knowledge cards'),
+    R('precrisisOnion','precrisisSchools','current','seals Layer 2 vertical rules and 15 DBOPFS knowledge cards'),
+    R('precrisisOnion','psychedelicConcierge','current','enforces Layer 3 surface-only orgPolicies over Wayfinder'),
+    R('precrisis','precrisisWayfinder','current','provides the Layer 1 core platform for Vertical #1'),
+    R('precrisis','precrisisPastoral','current','provides the Layer 1 core platform for Vertical #2'),
+    R('precrisis','precrisisChristian','current','provides the Layer 1 core platform for Vertical #3'),
+    R('precrisis','precrisisBiblical','current','provides the Layer 1 core platform for Vertical #4'),
+    R('precrisis','precrisisMilitary','current','provides the Layer 1 core platform for Vertical #5'),
+    R('precrisis','precrisisVeteransVa','current','provides the Layer 1 core platform for Vertical #6'),
+    R('precrisis','precrisisSchools','current','provides the Layer 1 core platform for Vertical #7'),
+    R('precrisisWayfinder','psychedelicConcierge','current','cascades sealed Layer 2 Wayfinder guardrails into the Layer 3 Capstone'),
+    R('precrisisWayfinder','support','current','routes urgent crises to 988 and human clinical support'),
+    R('precrisisWayfinder','cosmicComforts','planned','supplies grounded preparation and Tuesday-morning integration tracking'),
+    R('precrisisWayfinder','deaReadiness','planned','keeps navigation and debrief strictly separate from legal and medical clearance'),
+    R('psychedelicConcierge','support','current','inherits Layer 1 988/911 escalation and peer-support routes'),
+    R('precrisisPastoral','support','current','routes crises to 988 while preserving non-clinical pastoral boundaries'),
+    R('precrisisPastoral','faithProgram','planned','aligns with separated spiritual care and chaplaincy outreach'),
+    R('precrisisChristian','support','current','bridges licensed Christian therapy continuity with human crisis routing'),
+    R('precrisisChristian','mhSupport','planned','supports faith-integrated clinical reflection between sessions'),
+    R('precrisisBiblical','support','current','enforces Layer 1 crisis safety and medical-care respect alongside Scripture care'),
+    R('precrisisBiblical','faithProgram','planned','supports Scripture-centered local-church soul care'),
+    R('precrisisMilitary','military','current','delivers active-duty operational resilience and moral-injury reflection'),
+    R('precrisisMilitary','specialForces','planned','supports high-consequence decompression and readiness'),
+    R('precrisisMilitary','support','current','routes crises to 988/Military Crisis Line and MFLC/Chaplain care'),
+    R('precrisisVeteransVa','veterans','current','supports Veterans, VA care teams, PCAFC/PGCSS caregivers, and families'),
+    R('precrisisVeteransVa','warrior','lineage','extends veteran-centered wellness into VA and caregiver continuity'),
+    R('precrisisVeteransVa','veteranServices','planned','bridges post-crisis continuity with practical veteran navigation'),
+    R('precrisisVeteransVa','support','current','connects to Veterans Crisis Line (988 press 1) and human care'),
+    R('precrisisSchools','schools','current','equips 18+ educators, counselors, parents, and college learners'),
+    R('precrisisSchools','support','current','provides crisis-triage clarity and human referral without student PII'),
     R('precrisisModels','ollama','current','runs as protected, lazily created aliases'),
     R('boss','bossModels','current','selects the managed librarian family'),
     R('bossModels','ollama','current','runs as protected, lazily created aliases'),

@@ -52,4 +52,4 @@ Color carries meaning:
 - Behavioral-health capabilities are non-diagnostic and human-supported.
 - Public-safety capabilities support lawful evidence, due process, accountable investigators, and survivor safety—not automated guilt, punishment, targeting, or vigilante action.
 
-Map structure, new TWiN & Roshi ecosystem systems, public links, and current public-site evidence refreshed December 16, 2026 (89 mapped items across 8 ecosystem areas and 214 relationships). Earlier operational and funding baselines remain dated in each item’s evidence note.
+Map structure, PreCrisis 4-Layer Onion Super White-Label verticals, new TWiN & Roshi ecosystem systems, public links, and current public-site evidence refreshed December 31, 2026 (98 mapped items across 8 ecosystem areas and 255 relationships). Earlier operational and funding baselines remain dated in each item’s evidence note.

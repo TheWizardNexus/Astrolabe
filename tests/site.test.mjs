@@ -50,3 +50,54 @@ for (const page of ['index.html', 'map.html']) {
     assert.match(content, /href="https:\/\/roshi\.thewizardnexus\.com\/"/);
   });
 }
+
+const precrisisOnionUrls = [
+  'https://wayfinder.precrisis.ai/',
+  'https://psychedelic-concierge.precrisis.ai/',
+  'https://pastoral-care.precrisis.ai/',
+  'https://christian-therapy.precrisis.ai/',
+  'https://biblical-therapy.precrisis.ai/',
+  'https://military.precrisis.ai/',
+  'https://veterans-va.precrisis.ai/',
+  'https://schools.precrisis.ai/'
+];
+
+for (const file of ['index.html', 'map.html', 'src/astrolabe.fragment.html']) {
+  test(`${file} maps the PreCrisis 4-Layer Onion architecture and all 7 verticals + Capstone`, () => {
+    const content = read(file);
+    assert.match(content, /precrisisOnion/);
+    assert.match(content, /Powered by TWiN/);
+    assert.match(content, /DBOPFS/);
+    for (const url of precrisisOnionUrls) {
+      assert.ok(content.includes(url), `${file} must link canonical live vertical URL ${url}`);
+    }
+  });
+}
+
+for (const page of ['index.html', 'map.html']) {
+  test(`${page} graph references resolve cleanly with zero missing nodes`, () => {
+    const html = read(page);
+    const scriptMatch = html.match(/<script>\s*\(\(\) => \{\s*const root = document\.getElementById\('astrolabe'\);([\s\S]*?)const nodeById =/);
+    assert.ok(scriptMatch, `${page} must contain the Astrolabe graph definition`);
+    const graphBuilder = new Function(`
+      const root = { dataset: {} };
+      ${scriptMatch[1]}
+      return { groups, nodes, projectLinks, relations };
+    `);
+    const { groups, nodes, projectLinks, relations } = graphBuilder();
+    const nodeIds = new Set(nodes.map(n => n.id));
+    assert.equal(nodeIds.size, nodes.length, `${page} must not contain duplicate node IDs`);
+    for (const group of groups) {
+      for (const id of group.ids) {
+        assert.ok(nodeIds.has(id), `${page} group ${group.id} references missing node ${id}`);
+      }
+    }
+    for (const rel of relations) {
+      assert.ok(nodeIds.has(rel.from), `${page} relation from missing node ${rel.from}`);
+      assert.ok(nodeIds.has(rel.to), `${page} relation to missing node ${rel.to}`);
+    }
+    for (const id of Object.keys(projectLinks)) {
+      assert.ok(nodeIds.has(id), `${page} projectLinks references missing node ${id}`);
+    }
+  });
+}
